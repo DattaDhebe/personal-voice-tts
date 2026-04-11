@@ -1,6 +1,8 @@
-# Coqui TTS GPU Project - TTS Humanize
+# Personal Voice TTS
 
-A personal Text-to-Speech (TTS) training project using [Coqui TTS](https://github.com/coqui-ai/TTS) with VITS model for generating natural, personalized voice synthesis. This project converts text to speech with GPU acceleration (CUDA), enabling high-quality inference and fine-tuning on custom voice datasets.
+A comprehensive Text-to-Speech (TTS) training and inference framework using [Coqui TTS](https://github.com/coqui-ai/TTS) with VITS model for creating personalized voice synthesis. Train, refine, and deploy custom voice models with GPU acceleration (CUDA) on your own audio data for high-quality, natural-sounding speech generation.
+
+**Repository**: https://github.com/DattaDhebe/personal-voice-tts
 
 ## Project Overview
 
