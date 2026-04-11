@@ -1,31 +1,87 @@
-# Virtual environment
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+env/
 .venv/
 venv/
-env/
-
-# Training runs and checkpoints
-training_runs/
-
-# Audio files (large)
-processed_dataset/wavs/
-
-# Python cache
-__pycache__/
-*.pyc
-*.pyo
-*.pyd
-
-# Logs
-*.log
-
-# OS files
-.DS_Store
-Thumbs.db
+ENV/
+build/
+develop-eggs/
+dist/
+downloads/
+eggs/
+.eggs/
+lib/
+lib64/
+parts/
+sdist/
+var/
+wheels/
+*.egg-info/
+.installed.cfg
+*.egg
 
 # IDE
 .vscode/
 .idea/
+*.swp
+*.swo
+*~
+.DS_Store
+
+# Jupyter
+.ipynb_checkpoints/
+*.ipynb
+
+# Audio samples and outputs (inference results - not tracked)
+*.wav
+*.mp3
+output.wav
+sample*.wav
+output/
+outputs/
+samples/
+inference_outputs/
+
+# Training artifacts (large model files - DO NOT COMMIT)
+training_runs/
+*.pth
+*.pt
+checkpoint_*.pth
+best_model_*.pth
+events.out.tfevents*
+
+# TensorBoard logs
+logs/
+runs/
+
+# Dataset audio files (keep metadata only)
+processed_dataset/wavs/
+processed_dataset/*.csv
+processed_dataset/*.json
+# But track the cleaned versions:
+!processed_dataset/metadata_clean_v3.csv
+!processed_dataset/metadata_clean_train.csv
+!processed_dataset/metadata_clean_val.csv
+!processed_dataset/dataset_analysis_v3.json
+!processed_dataset/cleaning_report_v3.json
 
 # Temporary files
 *.tmp
 *.temp
+*.bak
+*.log
+trainer_*.log
+*.txt.bak
+
+# OS
+Thumbs.db
+.env
+.env.local
+
+# Project specific
+config_local.json
+personal_config.py

@@ -1,0 +1,27 @@
+{
+  "rows": 1432,
+  "missing_files": 0,
+  "text": {
+    "unique_texts": 1428,
+    "duplicate_entries": 4,
+    "chapter_titles": 0,
+    "artifact_candidates": 0,
+    "min_length": 24,
+    "avg_length": 79.76,
+    "max_length": 158
+  },
+  "audio": {
+    "duration_min_sec": 2.001,
+    "duration_avg_sec": 5.08,
+    "duration_max_sec": 8.978,
+    "rms_min": 0.100016,
+    "rms_avg": 0.113055,
+    "rms_max": 0.139449,
+    "peak_min": 0.4888,
+    "peak_avg": 0.614844,
+    "peak_max": 0.902985,
+    "lead_silence_avg_sec": 0.0664,
+    "trail_silence_avg_sec": 0.0197
+  },
+  "flagged_rows": []
+}

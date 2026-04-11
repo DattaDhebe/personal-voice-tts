@@ -1,0 +1,2260 @@
+{
+  "input_rows": 1762,
+  "kept_rows": 1432,
+  "removed_rows": 330,
+  "normalized_rows": 1,
+  "min_duration": 2.0,
+  "max_duration": 9.0,
+  "removed": [
+    {
+      "line": 1,
+      "reason": "chapter_title",
+      "wav": "wavs/0001_Chapter_1_System_and_Choice_0000.wav",
+      "text": "Title Chapter 1 System and Choice"
+    },
+    {
+      "line": 2,
+      "reason": "audio_too_short",
+      "wav": "wavs/0001_Chapter_1_System_and_Choice_0001.wav",
+      "text": "Bern, Switzerland",
+      "duration_sec": 1.15
+    },
+    {
+      "line": 5,
+      "reason": "audio_too_short",
+      "wav": "wavs/0001_Chapter_1_System_and_Choice_0005.wav",
+      "text": "on the roof of a luxury hotel.",
+      "duration_sec": 1.978
+    },
+    {
+      "line": 10,
+      "reason": "audio_too_short",
+      "wav": "wavs/0001_Chapter_1_System_and_Choice_0010.wav",
+      "text": "Me, time travel?",
+      "duration_sec": 1.2
+    },
+    {
+      "line": 20,
+      "reason": "system_dialogue",
+      "wav": "wavs/0001_Chapter_1_System_and_Choice_0020.wav",
+      "text": "Ding! It is detected that the host is online, and now it is bound to Zhuxian He technology system."
+    },
+    {
+      "line": 21,
+      "reason": "ui_counter",
+      "wav": "wavs/0001_Chapter_1_System_and_Choice_0021.wav",
+      "text": "Binding 1% 25% 50%"
+    },
+    {
+      "line": 22,
+      "reason": "ui_counter",
+      "wav": "wavs/0001_Chapter_1_System_and_Choice_0022.wav",
+      "text": "100 percent."
+    },
+    {
+      "line": 23,
+      "reason": "system_message",
+      "wav": "wavs/0001_Chapter_1_System_and_Choice_0023.wav",
+      "text": "Ding! The binding is completed. Dear host, Xuxin He technology system is here to serve you wholeheartedly."
+    },
+    {
+      "line": 31,
+      "reason": "system_dialogue",
+      "wav": "wavs/0001_Chapter_1_System_and_Choice_0032.wav",
+      "text": "Host, you just need to immerse your consciousness in your mind."
+    },
+    {
+      "line": 36,
+      "reason": "ocr_wrapper",
+      "wav": "wavs/0001_Chapter_1_System_and_Choice_0037.wav",
+      "text": "Open Black Lens Bracket Su Xun He, Technology System Close Black Lens Bracket"
+    },
+    {
+      "line": 37,
+      "reason": "system_dialogue",
+      "wav": "wavs/0001_Chapter_1_System_and_Choice_0038.wav",
+      "text": "Host Alderez Killian."
+    },
+    {
+      "line": 38,
+      "reason": "ui_counter",
+      "wav": "wavs/0001_Chapter_1_System_and_Choice_0039.wav",
+      "text": "Reputation 1000"
+    },
+    {
+      "line": 39,
+      "reason": "ui_counter",
+      "wav": "wavs/0001_Chapter_1_System_and_Choice_0040.wav",
+      "text": "Technology Mall Level 1000 Unlockable 1000"
+    },
+    {
+      "line": 49,
+      "reason": "audio_too_long",
+      "wav": "wavs/0001_Chapter_1_System_and_Choice_0050.wav",
+      "text": "You mean, as long as I can put on a show like those, capitalists, and then promote the company's products and let people use them, I can gain reputation points?",
+      "duration_sec": 10.142
+    },
+    {
+      "line": 52,
+      "reason": "ui_counter",
+      "wav": "wavs/0001_Chapter_1_System_and_Choice_0055.wav",
+      "text": "Looking at the display above, Kilian directly clicked the unlock button at the back of the technology mall."
+    },
+    {
+      "line": 53,
+      "reason": "ui_counter",
+      "wav": "wavs/0001_Chapter_1_System_and_Choice_0056.wav",
+      "text": "Immediately after the technology mall was unlocked, Killian saw that in the originally gray mall,"
+    },
+    {
+      "line": 55,
+      "reason": "audio_too_long",
+      "wav": "wavs/0001_Chapter_1_System_and_Choice_0058.wav",
+      "text": "They range from portable lithium batteries and diving oxygen masks to terminators, exoskeleton armors, T-virus, etc.",
+      "duration_sec": 9.09
+    },
+    {
+      "line": 56,
+      "reason": "audio_too_long",
+      "wav": "wavs/0001_Chapter_1_System_and_Choice_0059.wav",
+      "text": "There are even things like genetic maps, but currently the only ones Kilian can see are some simple creatures, such as anacondas and gorillas.",
+      "duration_sec": 9.316
+    },
+    {
+      "line": 67,
+      "reason": "audio_too_long",
+      "wav": "wavs/0001_Chapter_1_System_and_Choice_0075.wav",
+      "text": "This oscillation weakens the molecular bonds of whatever it cuts, thereby increasing its cutting ability and can easily of shredding high-strength alloys.",
+      "duration_sec": 9.785
+    },
+    {
+      "line": 74,
+      "reason": "audio_too_long",
+      "wav": "wavs/0002_Chapter_2_Maya_Hanson_0003.wav",
+      "text": "The terrifying spread of the T-virus alone means that he believes that even if the price is astronomical, the US government can take over it.",
+      "duration_sec": 9.767
+    },
+    {
+      "line": 77,
+      "reason": "audio_too_quiet",
+      "wav": "wavs/0002_Chapter_2_Maya_Hanson_0006.wav",
+      "text": "This has also led to a special shortage of human resources.",
+      "duration_sec": 3.846
+    },
+    {
+      "line": 78,
+      "reason": "audio_too_long",
+      "wav": "wavs/0002_Chapter_2_Maya_Hanson_0007.wav",
+      "text": "There is a rule on the battlefield that American soldiers can surrender unconditionally as long as they have a 50% death rate without any fault.",
+      "duration_sec": 9.386
+    },
+    {
+      "line": 80,
+      "reason": "audio_too_long",
+      "wav": "wavs/0002_Chapter_2_Maya_Hanson_0009.wav",
+      "text": "Therefore, they will invest a lot of research in biological weapons because no matter what else they invest in, in the final analysis, people need to operate it.",
+      "duration_sec": 10.782
+    },
+    {
+      "line": 88,
+      "reason": "audio_too_short",
+      "wav": "wavs/0002_Chapter_2_Maya_Hanson_0018.wav",
+      "text": "and nothing else is needed.",
+      "duration_sec": 1.75
+    },
+    {
+      "line": 90,
+      "reason": "audio_too_long",
+      "wav": "wavs/0002_Chapter_2_Maya_Hanson_0020.wav",
+      "text": "He can be thrown to the enemy country at will and directly unlock the final form. If he can't kill the other country, he will be disgusted to death.",
+      "duration_sec": 9.101
+    },
+    {
+      "line": 91,
+      "reason": "audio_too_long",
+      "wav": "wavs/0002_Chapter_2_Maya_Hanson_0022.wav",
+      "text": "All in all, if there is anything that is the least cost effective in the system, it is the genetic map. The price is comparable to the top technology he can unlock currently.",
+      "duration_sec": 11.4
+    },
+    {
+      "line": 103,
+      "reason": "audio_too_long",
+      "wav": "wavs/0002_Chapter_2_Maya_Hanson_0034.wav",
+      "text": "Once it is developed, it can be used in a wide range of applications. Whether it is military, national defense, or aerospace, it will be very popular.",
+      "duration_sec": 10.099
+    },
+    {
+      "line": 105,
+      "reason": "audio_too_long",
+      "wav": "wavs/0002_Chapter_2_Maya_Hanson_0036.wav",
+      "text": "He has seen the anime Super Marines, not to mention that the chip itself can be used for various upgrades to expand Baymax's service routes.",
+      "duration_sec": 9.5
+    },
+    {
+      "line": 111,
+      "reason": "audio_too_long",
+      "wav": "wavs/0002_Chapter_2_Maya_Hanson_0042.wav",
+      "text": "As long as he chooses this one, it can be said that even if he does not seek cooperation with any company, he can make his name as a pioneer technology.",
+      "duration_sec": 10.123
+    },
+    {
+      "line": 122,
+      "reason": "audio_too_quiet",
+      "wav": "wavs/0002_Chapter_2_Maya_Hanson_0054.wav",
+      "text": "Smart chips, carbon fiber brackets, power motors, hyperspectral cameras and vinyl skins all take a lot of time and effort to make.",
+      "duration_sec": 8.237
+    },
+    {
+      "line": 139,
+      "reason": "audio_too_quiet",
+      "wav": "wavs/0002_Chapter_2_Maya_Hanson_0071.wav",
+      "text": "where wealthy people gathered to secure funds for her years of research.",
+      "duration_sec": 4.505
+    },
+    {
+      "line": 144,
+      "reason": "audio_too_long",
+      "wav": "wavs/0002_Chapter_2_Maya_Hanson_0076.wav",
+      "text": "It can be said that the sugar-coated shells directed by Maya Hansen were eaten up by Tony inside and out. As for the shells, they were simply thrown away.",
+      "duration_sec": 9.786
+    },
+    {
+      "line": 146,
+      "reason": "audio_too_long",
+      "wav": "wavs/0003_Chapter_3_Winning_over_and_returning_to_China_0001.wav",
+      "text": "And now, the dance has passed, and with Tony Stark leaving without saying goodbye and the rich people leaving, her stay here naturally has no meaning.",
+      "duration_sec": 9.111
+    },
+    {
+      "line": 168,
+      "reason": "audio_too_short",
+      "wav": "wavs/0003_Chapter_3_Winning_over_and_returning_to_China_0024.wav",
+      "text": "Let's not talk about that.",
+      "duration_sec": 1.544
+    },
+    {
+      "line": 177,
+      "reason": "audio_too_long",
+      "wav": "wavs/0003_Chapter_3_Winning_over_and_returning_to_China_0033.wav",
+      "text": "For some reason, Maya Hanson subconsciously felt guilty. After all, if she hadn't been pulling Tony to let him see her research, maybe Tony wouldn't have broken the appointment.",
+      "duration_sec": 11.457
+    },
+    {
+      "line": 184,
+      "reason": "audio_too_long",
+      "wav": "wavs/0003_Chapter_3_Winning_over_and_returning_to_China_0040.wav",
+      "text": "After seeing a taxi coming, Kilian got in it after saying the last sentence, and then gradually disappeared into the distance as the taxi started to take off.",
+      "duration_sec": 10.761
+    },
+    {
+      "line": 190,
+      "reason": "audio_too_long",
+      "wav": "wavs/0003_Chapter_3_Winning_over_and_returning_to_China_0047.wav",
+      "text": "But the result was, it was like a chicken and eggs. When she woke up this morning, she even felt that the world was big, but she didn't have a place, a feeling of.",
+      "duration_sec": 9.722
+    },
+    {
+      "line": 195,
+      "reason": "audio_too_quiet",
+      "wav": "wavs/0003_Chapter_3_Winning_over_and_returning_to_China_0053.wav",
+      "text": "At least, she has full confidence in her research.",
+      "duration_sec": 3.094
+    },
+    {
+      "line": 197,
+      "reason": "audio_too_quiet",
+      "wav": "wavs/0003_Chapter_3_Winning_over_and_returning_to_China_0055.wav",
+      "text": "and she looked at the business card in her hand with bright eyes.",
+      "duration_sec": 3.239
+    },
+    {
+      "line": 201,
+      "reason": "ocr_ellipsis",
+      "wav": "wavs/0003_Chapter_3_Winning_over_and_returning_to_China_0059.wav",
+      "text": "Ellipsis ellipsis"
+    },
+    {
+      "line": 202,
+      "reason": "audio_too_short",
+      "wav": "wavs/0003_Chapter_3_Winning_over_and_returning_to_China_0060.wav",
+      "text": "and the other side.",
+      "duration_sec": 1.206
+    },
+    {
+      "line": 203,
+      "reason": "audio_too_short",
+      "wav": "wavs/0003_Chapter_3_Winning_over_and_returning_to_China_0061.wav",
+      "text": "Miami, Florida.",
+      "duration_sec": 1.543
+    },
+    {
+      "line": 210,
+      "reason": "audio_too_long",
+      "wav": "wavs/0003_Chapter_3_Winning_over_and_returning_to_China_0068.wav",
+      "text": "Because the materials needed to make Dubai needed to be specially ordered and customized, he immediately contacted the person in charge of the company's purchasing department.",
+      "duration_sec": 11.254
+    },
+    {
+      "line": 219,
+      "reason": "ocr_ellipsis",
+      "wav": "wavs/0003_Chapter_3_Winning_over_and_returning_to_China_0077.wav",
+      "text": "Ellipsis ellipsis"
+    },
+    {
+      "line": 220,
+      "reason": "audio_too_short",
+      "wav": "wavs/0003_Chapter_3_Winning_over_and_returning_to_China_0079.wav",
+      "text": "with the morning light shining.",
+      "duration_sec": 1.91
+    },
+    {
+      "line": 223,
+      "reason": "chapter_title",
+      "wav": "wavs/0004_Chapter_4_Stark_Architecture_0000.wav",
+      "text": "Title Chapter 4 Stark Architecture"
+    },
+    {
+      "line": 252,
+      "reason": "audio_too_long",
+      "wav": "wavs/0004_Chapter_4_Stark_Architecture_0031.wav",
+      "text": "Believe me, Lisa, within a few months we will usher in earth-shaking changes, and what I have to do now is to get ahead of this and plan for my future.",
+      "duration_sec": 9.55
+    },
+    {
+      "line": 254,
+      "reason": "audio_too_long",
+      "wav": "wavs/0004_Chapter_4_Stark_Architecture_0033.wav",
+      "text": "In response to Lise's question, Kilian straightened his suit, then stood up, looked at the rising sun outside the window, and said firmly, Every word.",
+      "duration_sec": 9.161
+    },
+    {
+      "line": 259,
+      "reason": "ocr_code",
+      "wav": "wavs/0004_Chapter_4_Stark_Architecture_0038.wav",
+      "text": "code dot dot dot quote."
+    },
+    {
+      "line": 264,
+      "reason": "audio_too_long",
+      "wav": "wavs/0004_Chapter_4_Stark_Architecture_0046.wav",
+      "text": "Looking at the blonde secretary in front of him, who respectfully closed the door and left, Killian couldn't help but have a high degree of recognition of his previous taste.",
+      "duration_sec": 10.626
+    },
+    {
+      "line": 273,
+      "reason": "audio_too_quiet",
+      "wav": "wavs/0004_Chapter_4_Stark_Architecture_0056.wav",
+      "text": "Of course, except for the Tyrant experiment.",
+      "duration_sec": 3.002
+    },
+    {
+      "line": 274,
+      "reason": "audio_too_short",
+      "wav": "wavs/0004_Chapter_4_Stark_Architecture_0057.wav",
+      "text": "if you are a liquor.",
+      "duration_sec": 1.158
+    },
+    {
+      "line": 283,
+      "reason": "audio_too_quiet",
+      "wav": "wavs/0004_Chapter_4_Stark_Architecture_0066.wav",
+      "text": "Of course apart from this, rent is also the most expensive.",
+      "duration_sec": 3.812
+    },
+    {
+      "line": 284,
+      "reason": "audio_too_long",
+      "wav": "wavs/0004_Chapter_4_Stark_Architecture_0067.wav",
+      "text": "Soon after, following the researchers in white coats, they finally arrived at the designated test area after passing through the isolation gates.",
+      "duration_sec": 9.629
+    },
+    {
+      "line": 298,
+      "reason": "audio_too_short",
+      "wav": "wavs/0005_Chapter_5_Painting_before_research_0008.wav",
+      "text": "Don't worry, everyone.",
+      "duration_sec": 1.428
+    },
+    {
+      "line": 305,
+      "reason": "audio_too_long",
+      "wav": "wavs/0005_Chapter_5_Painting_before_research_0017.wav",
+      "text": "At this moment, everyone seemed to see that not long after, they were holding a lot of money. Beautiful women, luxury cars, and mansions. Everything seemed to be waving to them.",
+      "duration_sec": 11.376
+    },
+    {
+      "line": 306,
+      "reason": "ocr_quote",
+      "wav": "wavs/0005_Chapter_5_Painting_before_research_0018.wav",
+      "text": "Clap clap clap single quote"
+    },
+    {
+      "line": 317,
+      "reason": "audio_too_long",
+      "wav": "wavs/0005_Chapter_5_Painting_before_research_0030.wav",
+      "text": "and the United States takes it the most seriously. It can be said that as long as there is a problem with your product and the child is even slightly injured, you will face endless legal action.",
+      "duration_sec": 11.652
+    },
+    {
+      "line": 318,
+      "reason": "audio_too_short",
+      "wav": "wavs/0005_Chapter_5_Painting_before_research_0031.wav",
+      "text": "litigation and compensation.",
+      "duration_sec": 1.886
+    },
+    {
+      "line": 330,
+      "reason": "audio_too_long",
+      "wav": "wavs/0005_Chapter_5_Painting_before_research_0044.wav",
+      "text": "Okay, now everyone has got their own tasks. I only have one requirement for you, and that is to complete it with high quality and quantity.",
+      "duration_sec": 9.172
+    },
+    {
+      "line": 331,
+      "reason": "audio_too_long",
+      "wav": "wavs/0005_Chapter_5_Painting_before_research_0045.wav",
+      "text": "And I can say this, your completion speed is inversely proportional to the thickness of your bonus. The faster you complete it, the richer the bonus will be.",
+      "duration_sec": 9.465
+    },
+    {
+      "line": 332,
+      "reason": "audio_too_short",
+      "wav": "wavs/0005_Chapter_5_Painting_before_research_0046.wav",
+      "text": "Okay, let's get busy now.",
+      "duration_sec": 1.861
+    },
+    {
+      "line": 335,
+      "reason": "audio_too_long",
+      "wav": "wavs/0005_Chapter_5_Painting_before_research_0049.wav",
+      "text": "Prepare to start studying Debye's final large-scale core, pseudo-artificial intelligence chips, and hyperspectral cameras that can scan the human body.",
+      "duration_sec": 10.064
+    },
+    {
+      "line": 339,
+      "reason": "ocr_ellipsis",
+      "wav": "wavs/0005_Chapter_5_Painting_before_research_0053.wav",
+      "text": "Ellipsis ellipsis"
+    },
+    {
+      "line": 340,
+      "reason": "audio_too_long",
+      "wav": "wavs/0005_Chapter_5_Painting_before_research_0054.wav",
+      "text": "In the blink of an eye, a month has passed quietly, and before you know it, the entire United States has entered into the carnival dedicated to the New Year.",
+      "duration_sec": 10.398
+    },
+    {
+      "line": 343,
+      "reason": "audio_too_short",
+      "wav": "wavs/0005_Chapter_5_Painting_before_research_0057.wav",
+      "text": "But there is such a different company.",
+      "duration_sec": 1.895
+    },
+    {
+      "line": 350,
+      "reason": "audio_too_short",
+      "wav": "wavs/0005_Chapter_5_Painting_before_research_0064.wav",
+      "text": "The voltage is stable.",
+      "duration_sec": 1.502
+    },
+    {
+      "line": 352,
+      "reason": "audio_too_short",
+      "wav": "wavs/0005_Chapter_5_Painting_before_research_0066.wav",
+      "text": "along with it in the laboratory.",
+      "duration_sec": 1.991
+    },
+    {
+      "line": 354,
+      "reason": "audio_too_short",
+      "wav": "wavs/0005_Chapter_5_Painting_before_research_0068.wav",
+      "text": "and everything was normal.",
+      "duration_sec": 1.63
+    },
+    {
+      "line": 364,
+      "reason": "audio_too_short",
+      "wav": "wavs/0005_Chapter_5_Painting_before_research_0081.wav",
+      "text": "Hello Boss, I'm Dubai.",
+      "duration_sec": 1.577
+    },
+    {
+      "line": 370,
+      "reason": "audio_too_quiet",
+      "wav": "wavs/0006_Chapter_6_The_Birth_of_Baymax_0000.wav",
+      "text": "Title, Chapter 6 The Birth of Baymax",
+      "duration_sec": 2.661
+    },
+    {
+      "line": 372,
+      "reason": "audio_too_short",
+      "wav": "wavs/0006_Chapter_6_The_Birth_of_Baymax_0002.wav",
+      "text": "Now I will scan you.",
+      "duration_sec": 1.371
+    },
+    {
+      "line": 385,
+      "reason": "audio_too_short",
+      "wav": "wavs/0006_Chapter_6_The_Birth_of_Baymax_0015.wav",
+      "text": "so he gave himself a knife.",
+      "duration_sec": 1.687
+    },
+    {
+      "line": 391,
+      "reason": "audio_too_short",
+      "wav": "wavs/0006_Chapter_6_The_Birth_of_Baymax_0022.wav",
+      "text": "You performed very well.",
+      "duration_sec": 1.667
+    },
+    {
+      "line": 394,
+      "reason": "audio_too_short",
+      "wav": "wavs/0006_Chapter_6_The_Birth_of_Baymax_0025.wav",
+      "text": "Ness, I really like this.",
+      "duration_sec": 1.758
+    },
+    {
+      "line": 396,
+      "reason": "audio_too_long",
+      "wav": "wavs/0006_Chapter_6_The_Birth_of_Baymax_0027.wav",
+      "text": "If you are satisfied with my service, please give me a positive review, otherwise I will not be able to return to the dormant warehouse to rest.",
+      "duration_sec": 9.326
+    },
+    {
+      "line": 403,
+      "reason": "audio_too_long",
+      "wav": "wavs/0006_Chapter_6_The_Birth_of_Baymax_0034.wav",
+      "text": "and all the staff here at this moment, as if because of Killian's evaluation and Baymax's performance, everyone couldn't help but cheer happily.",
+      "duration_sec": 9.676
+    },
+    {
+      "line": 412,
+      "reason": "audio_too_long",
+      "wav": "wavs/0006_Chapter_6_The_Birth_of_Baymax_0046.wav",
+      "text": "And as if by chance, just after everyone walked out of the laboratory and arrived at the entrance of the company, fireworks suddenly lit up the entire night sky.",
+      "duration_sec": 10.944
+    },
+    {
+      "line": 419,
+      "reason": "ocr_ellipsis",
+      "wav": "wavs/0006_Chapter_6_The_Birth_of_Baymax_0053.wav",
+      "text": "Ellipsis ellipsis"
+    },
+    {
+      "line": 426,
+      "reason": "audio_too_short",
+      "wav": "wavs/0006_Chapter_6_The_Birth_of_Baymax_0061.wav",
+      "text": "Swimming is his best choice now.",
+      "duration_sec": 1.922
+    },
+    {
+      "line": 430,
+      "reason": "ocr_wrapper",
+      "wav": "wavs/0006_Chapter_6_The_Birth_of_Baymax_0065.wav",
+      "text": "Open Black Lens Bracket Su Xun He, Technology System Close Black Lens Bracket."
+    },
+    {
+      "line": 431,
+      "reason": "system_dialogue",
+      "wav": "wavs/0006_Chapter_6_The_Birth_of_Baymax_0066.wav",
+      "text": "Host Alderez Killian."
+    },
+    {
+      "line": 432,
+      "reason": "ui_counter",
+      "wav": "wavs/0006_Chapter_6_The_Birth_of_Baymax_0067.wav",
+      "text": "Reputation, 726."
+    },
+    {
+      "line": 433,
+      "reason": "ui_counter",
+      "wav": "wavs/0006_Chapter_6_The_Birth_of_Baymax_0068.wav",
+      "text": "Technology Mall, level 1000, 10,000."
+    },
+    {
+      "line": 434,
+      "reason": "system_message",
+      "wav": "wavs/0006_Chapter_6_The_Birth_of_Baymax_0069.wav",
+      "text": "Technology unlocking progress. None."
+    },
+    {
+      "line": 435,
+      "reason": "system_message",
+      "wav": "wavs/0006_Chapter_6_The_Birth_of_Baymax_0070.wav",
+      "text": "Technology unlocked. Baymax Elementary Model. Completeness 100%."
+    },
+    {
+      "line": 439,
+      "reason": "audio_too_long",
+      "wav": "wavs/0006_Chapter_6_The_Birth_of_Baymax_0074.wav",
+      "text": "The later InSight project, Ultron, the Dark Elves, Thanos and even the Celestials contained in the Earth itself, none of these can be solved by his small arms and legs.",
+      "duration_sec": 9.996
+    },
+    {
+      "line": 448,
+      "reason": "audio_too_quiet",
+      "wav": "wavs/0006_Chapter_6_The_Birth_of_Baymax_0084.wav",
+      "text": "but can also treat thousands of diseases.",
+      "duration_sec": 2.699
+    },
+    {
+      "line": 449,
+      "reason": "chapter_title",
+      "wav": "wavs/0007_Chapter_7_T_Virus_and_Invitation_Letter_0000.wav",
+      "text": "Title Chapter 7 T-Virus and Invitation Letter"
+    },
+    {
+      "line": 485,
+      "reason": "audio_too_long",
+      "wav": "wavs/0007_Chapter_7_T_Virus_and_Invitation_Letter_0036.wav",
+      "text": "In the early days of Marvel, Tony was able to announce to the world's media that his technology was at least 20 years ahead of the world. This was also the reason.",
+      "duration_sec": 10.862
+    },
+    {
+      "line": 488,
+      "reason": "audio_too_long",
+      "wav": "wavs/0007_Chapter_7_T_Virus_and_Invitation_Letter_0039.wav",
+      "text": "and he only needs to point out the direction at critical moments, even if sometimes he cooperates and points to a smaller range, then the speed will be faster.",
+      "duration_sec": 9.976
+    },
+    {
+      "line": 490,
+      "reason": "audio_too_long",
+      "wav": "wavs/0007_Chapter_7_T_Virus_and_Invitation_Letter_0041.wav",
+      "text": "and then used the Mk 2017 Nano armor to form a team to defeat Thanos in 50. In less than 10 years, his armors have ushered in rapid changes, changes.",
+      "duration_sec": 11.617
+    },
+    {
+      "line": 494,
+      "reason": "audio_too_long",
+      "wav": "wavs/0007_Chapter_7_T_Virus_and_Invitation_Letter_0045.wav",
+      "text": "It can be said that if Killian owns Skynet, he will usher in extremely rapid development in technology research and development.",
+      "duration_sec": 9.004
+    },
+    {
+      "line": 497,
+      "reason": "audio_too_long",
+      "wav": "wavs/0007_Chapter_7_T_Virus_and_Invitation_Letter_0048.wav",
+      "text": "A high technology that is coveted by every country and has ultra-futuristic elements, if it cannot be guaranteed that everyone can get it.",
+      "duration_sec": 9.833
+    },
+    {
+      "line": 507,
+      "reason": "audio_too_quiet",
+      "wav": "wavs/0007_Chapter_7_T_Virus_and_Invitation_Letter_0058.wav",
+      "text": "and then being feared by other countries and foreign forces.",
+      "duration_sec": 4.012
+    },
+    {
+      "line": 510,
+      "reason": "ocr_ellipsis",
+      "wav": "wavs/0007_Chapter_7_T_Virus_and_Invitation_Letter_0062.wav",
+      "text": "Ellipsis ellipsis"
+    },
+    {
+      "line": 519,
+      "reason": "audio_too_short",
+      "wav": "wavs/0007_Chapter_7_T_Virus_and_Invitation_Letter_0071.wav",
+      "text": "Why don't you go and have a look?",
+      "duration_sec": 1.982
+    },
+    {
+      "line": 534,
+      "reason": "audio_too_short",
+      "wav": "wavs/0008_Chapter_8_Invitation_letter_and_reactions_from_all_walks_of_life_0005.wav",
+      "text": "too many people in general.",
+      "duration_sec": 1.541
+    },
+    {
+      "line": 537,
+      "reason": "ocr_ellipsis",
+      "wav": "wavs/0008_Chapter_8_Invitation_letter_and_reactions_from_all_walks_of_life_0008.wav",
+      "text": "Ellipsis ellipsis"
+    },
+    {
+      "line": 541,
+      "reason": "audio_too_long",
+      "wav": "wavs/0008_Chapter_8_Invitation_letter_and_reactions_from_all_walks_of_life_0012.wav",
+      "text": "Looking at the newspaper office, which has been unable to make ends meet for several months in a row because it has not had any good news recently.",
+      "duration_sec": 9.287
+    },
+    {
+      "line": 543,
+      "reason": "audio_too_short",
+      "wav": "wavs/0008_Chapter_8_Invitation_letter_and_reactions_from_all_walks_of_life_0014.wav",
+      "text": "And that's not all.",
+      "duration_sec": 1.218
+    },
+    {
+      "line": 545,
+      "reason": "audio_too_short",
+      "wav": "wavs/0008_Chapter_8_Invitation_letter_and_reactions_from_all_walks_of_life_0017.wav",
+      "text": "Photos angry.",
+      "duration_sec": 1.111
+    },
+    {
+      "line": 554,
+      "reason": "audio_too_long",
+      "wav": "wavs/0008_Chapter_8_Invitation_letter_and_reactions_from_all_walks_of_life_0026.wav",
+      "text": "After muttering something, Jameson finally opened the letter with doubts in his heart, and inside he took out the letter paper with Debye's photo and his detailed introduction.",
+      "duration_sec": 11.199
+    },
+    {
+      "line": 557,
+      "reason": "audio_too_short",
+      "wav": "wavs/0008_Chapter_8_Invitation_letter_and_reactions_from_all_walks_of_life_0029.wav",
+      "text": "Interesting.",
+      "duration_sec": 1.01
+    },
+    {
+      "line": 558,
+      "reason": "audio_too_short",
+      "wav": "wavs/0008_Chapter_8_Invitation_letter_and_reactions_from_all_walks_of_life_0030.wav",
+      "text": "after opening it.",
+      "duration_sec": 1.076
+    },
+    {
+      "line": 571,
+      "reason": "audio_too_long",
+      "wav": "wavs/0008_Chapter_8_Invitation_letter_and_reactions_from_all_walks_of_life_0043.wav",
+      "text": "Putting it on the second page, the whole text revolves around the title, which roughly means, shock, is the birth of robots a blessing for mankind or the end of the world?",
+      "duration_sec": 10.27
+    },
+    {
+      "line": 574,
+      "reason": "audio_too_short",
+      "wav": "wavs/0008_Chapter_8_Invitation_letter_and_reactions_from_all_walks_of_life_0046.wav",
+      "text": "Jamison continued.",
+      "duration_sec": 1.451
+    },
+    {
+      "line": 577,
+      "reason": "audio_too_short",
+      "wav": "wavs/0008_Chapter_8_Invitation_letter_and_reactions_from_all_walks_of_life_0049.wav",
+      "text": "after hearing what his boss said.",
+      "duration_sec": 1.997
+    },
+    {
+      "line": 580,
+      "reason": "audio_too_short",
+      "wav": "wavs/0008_Chapter_8_Invitation_letter_and_reactions_from_all_walks_of_life_0053.wav",
+      "text": "Did he mention robots?",
+      "duration_sec": 1.621
+    },
+    {
+      "line": 589,
+      "reason": "audio_too_quiet",
+      "wav": "wavs/0008_Chapter_8_Invitation_letter_and_reactions_from_all_walks_of_life_0069.wav",
+      "text": "I understand. I understand. Thank you boss for your advice. I'll go get it right away.",
+      "duration_sec": 5.448
+    },
+    {
+      "line": 594,
+      "reason": "audio_too_short",
+      "wav": "wavs/0008_Chapter_8_Invitation_letter_and_reactions_from_all_walks_of_life_0074.wav",
+      "text": "Let the leaders worry less.",
+      "duration_sec": 1.655
+    },
+    {
+      "line": 600,
+      "reason": "audio_too_short",
+      "wav": "wavs/0008_Chapter_8_Invitation_letter_and_reactions_from_all_walks_of_life_0080.wav",
+      "text": "Of course it's just possible.",
+      "duration_sec": 1.806
+    },
+    {
+      "line": 605,
+      "reason": "ocr_ellipsis",
+      "wav": "wavs/0008_Chapter_8_Invitation_letter_and_reactions_from_all_walks_of_life_0085.wav",
+      "text": "Ellipsis ellipsis"
+    },
+    {
+      "line": 606,
+      "reason": "audio_too_short",
+      "wav": "wavs/0008_Chapter_8_Invitation_letter_and_reactions_from_all_walks_of_life_0086.wav",
+      "text": "Saturday night.",
+      "duration_sec": 1.217
+    },
+    {
+      "line": 616,
+      "reason": "audio_too_short",
+      "wav": "wavs/0009_Chapter_9_Product_Launch_0007.wav",
+      "text": "It is the darling of this city.",
+      "duration_sec": 1.807
+    },
+    {
+      "line": 618,
+      "reason": "audio_too_long",
+      "wav": "wavs/0009_Chapter_9_Product_Launch_0010.wav",
+      "text": "In one week, Pioneer Technologies press conference in New York only welcomed less than 20 reporters who came to attend the press conference.",
+      "duration_sec": 9.239
+    },
+    {
+      "line": 628,
+      "reason": "audio_too_long",
+      "wav": "wavs/0009_Chapter_9_Product_Launch_0022.wav",
+      "text": "so that they can write the next day that the IQ of such and such media reporters is worrying and April Fool's Day jokes can actually be taken seriously.",
+      "duration_sec": 10.504
+    },
+    {
+      "line": 629,
+      "reason": "ocr_ellipsis",
+      "wav": "wavs/0009_Chapter_9_Product_Launch_0023.wav",
+      "text": "Ellipsis ellipsis"
+    },
+    {
+      "line": 633,
+      "reason": "audio_too_short",
+      "wav": "wavs/0009_Chapter_9_Product_Launch_0027.wav",
+      "text": "Hello everyone.",
+      "duration_sec": 1.121
+    },
+    {
+      "line": 635,
+      "reason": "audio_too_long",
+      "wav": "wavs/0009_Chapter_9_Product_Launch_0029.wav",
+      "text": "This time, I am very grateful to the elite media people from major newspapers who were invited to the scene and the tens of thousands of spectators at the scene.",
+      "duration_sec": 10.384
+    },
+    {
+      "line": 638,
+      "reason": "audio_too_long",
+      "wav": "wavs/0009_Chapter_9_Product_Launch_0032.wav",
+      "text": "Looking at the hundreds of people in front of him, as well as the people coming and going outside, and tens of thousands of people stopping in the square from time to time to watch him on the big screen,",
+      "duration_sec": 10.916
+    },
+    {
+      "line": 643,
+      "reason": "audio_too_short",
+      "wav": "wavs/0009_Chapter_9_Product_Launch_0037.wav",
+      "text": "For Killian, none of this mattered.",
+      "duration_sec": 1.866
+    },
+    {
+      "line": 654,
+      "reason": "audio_too_short",
+      "wav": "wavs/0009_Chapter_9_Product_Launch_0048.wav",
+      "text": "as Killian finished speaking.",
+      "duration_sec": 1.872
+    },
+    {
+      "line": 663,
+      "reason": "ocr_ellipsis",
+      "wav": "wavs/0009_Chapter_9_Product_Launch_0057.wav",
+      "text": "Ellipsis ellipsis"
+    },
+    {
+      "line": 667,
+      "reason": "audio_too_long",
+      "wav": "wavs/0009_Chapter_9_Product_Launch_0061.wav",
+      "text": "After the red and white suitcase unfolded, everyone realized that the suitcase was entirely red, and the so-called white was the real protagonist this time.",
+      "duration_sec": 9.826
+    },
+    {
+      "line": 676,
+      "reason": "audio_too_short",
+      "wav": "wavs/0009_Chapter_9_Product_Launch_0070.wav",
+      "text": "Impossible.",
+      "duration_sec": 1.012
+    },
+    {
+      "line": 678,
+      "reason": "ocr_ellipsis",
+      "wav": "wavs/0009_Chapter_9_Product_Launch_0072.wav",
+      "text": "Ellipsis ellipsis"
+    },
+    {
+      "line": 683,
+      "reason": "audio_too_short",
+      "wav": "wavs/0009_Chapter_9_Product_Launch_0077.wav",
+      "text": "immediately stood up and spoke.",
+      "duration_sec": 1.994
+    },
+    {
+      "line": 684,
+      "reason": "chapter_title",
+      "wav": "wavs/0010_Chapter_10_Dabai\u2019s_personal_show_0000.wav",
+      "text": "Title Chapter 10 Dubai's Personal Show"
+    },
+    {
+      "line": 685,
+      "reason": "audio_too_long",
+      "wav": "wavs/0010_Chapter_10_Dabai\u2019s_personal_show_0001.wav",
+      "text": "However, the people present did not pay attention to their doubts, because everyone's eyes moved to Dubai and could not move away even for a second.",
+      "duration_sec": 9.342
+    },
+    {
+      "line": 690,
+      "reason": "audio_too_long",
+      "wav": "wavs/0010_Chapter_10_Dabai\u2019s_personal_show_0006.wav",
+      "text": "Okay, please be patient and don't get excited. Next I will use the on-site roll call method to select those who are willing to come up to experience it one by one.",
+      "duration_sec": 10.367
+    },
+    {
+      "line": 691,
+      "reason": "audio_too_long",
+      "wav": "wavs/0010_Chapter_10_Dabai\u2019s_personal_show_0008.wav",
+      "text": "Next, please invite the beautiful reporter in the second row in the first row to come up. You can think of your own questions and talk to R. Dubai. It's all fine.",
+      "duration_sec": 9.684
+    },
+    {
+      "line": 697,
+      "reason": "audio_too_short",
+      "wav": "wavs/0010_Chapter_10_Dabai\u2019s_personal_show_0014.wav",
+      "text": "Can I really touch him?",
+      "duration_sec": 1.402
+    },
+    {
+      "line": 698,
+      "reason": "audio_too_long",
+      "wav": "wavs/0010_Chapter_10_Dabai\u2019s_personal_show_0015.wav",
+      "text": "At this time, the beautiful reporter who was selected seemed to have suddenly won a million dollar prize. She was so excited that she didn't even know how she got to the stage.",
+      "duration_sec": 10.511
+    },
+    {
+      "line": 703,
+      "reason": "audio_too_short",
+      "wav": "wavs/0010_Chapter_10_Dabai\u2019s_personal_show_0020.wav",
+      "text": "Excuse me, can I hug you?",
+      "duration_sec": 1.938
+    },
+    {
+      "line": 704,
+      "reason": "audio_too_long",
+      "wav": "wavs/0010_Chapter_10_Dabai\u2019s_personal_show_0021.wav",
+      "text": "At this moment, after seeing the boss's signal and looking at the lady approaching him, Dubai also tilted his head, opened his arms and said,",
+      "duration_sec": 9.113
+    },
+    {
+      "line": 705,
+      "reason": "audio_too_short",
+      "wav": "wavs/0010_Chapter_10_Dabai\u2019s_personal_show_0023.wav",
+      "text": "He must be a horny robot.",
+      "duration_sec": 1.986
+    },
+    {
+      "line": 707,
+      "reason": "audio_too_long",
+      "wav": "wavs/0010_Chapter_10_Dabai\u2019s_personal_show_0026.wav",
+      "text": "If a robot, and it looks like a male robot, says something like this to a female reporter, everyone will doubt whether there is something bad in the developer's mind.",
+      "duration_sec": 9.949
+    },
+    {
+      "line": 716,
+      "reason": "audio_too_short",
+      "wav": "wavs/0010_Chapter_10_Dabai\u2019s_personal_show_0036.wav",
+      "text": "Do I need to let go of you?",
+      "duration_sec": 1.711
+    },
+    {
+      "line": 726,
+      "reason": "audio_too_long",
+      "wav": "wavs/0010_Chapter_10_Dabai\u2019s_personal_show_0048.wav",
+      "text": "She had never thought that a robot could behave so well in humanization, even that even before she took the lollipop in her mouth, she seemed to feel the sweetness.",
+      "duration_sec": 10.067
+    },
+    {
+      "line": 727,
+      "reason": "audio_too_long",
+      "wav": "wavs/0010_Chapter_10_Dabai\u2019s_personal_show_0049.wav",
+      "text": "According to my database, boyfriend is a human male friend. It is usually a term used between lovers and is in a state before marriage.",
+      "duration_sec": 9.267
+    },
+    {
+      "line": 728,
+      "reason": "audio_too_long",
+      "wav": "wavs/0010_Chapter_10_Dabai\u2019s_personal_show_0050.wav",
+      "text": "It often describes a man and woman who are in a relationship. When the woman recognizes that the man is in a relationship, she expresses her position by calling her boyfriend.",
+      "duration_sec": 11.548
+    },
+    {
+      "line": 734,
+      "reason": "ocr_ellipsis",
+      "wav": "wavs/0010_Chapter_10_Dabai\u2019s_personal_show_0056.wav",
+      "text": "Ellipsis ellipsis"
+    },
+    {
+      "line": 737,
+      "reason": "audio_too_long",
+      "wav": "wavs/0010_Chapter_10_Dabai\u2019s_personal_show_0059.wav",
+      "text": "Therefore, those reporters who had not come originally or who had come without any interview equipment were already so anxious that they started making phone calls.",
+      "duration_sec": 10.483
+    },
+    {
+      "line": 738,
+      "reason": "audio_too_quiet",
+      "wav": "wavs/0010_Chapter_10_Dabai\u2019s_personal_show_0060.wav",
+      "text": "Quick, quick, get the interview equipment and come straight here.",
+      "duration_sec": 3.511
+    },
+    {
+      "line": 739,
+      "reason": "audio_too_quiet",
+      "wav": "wavs/0010_Chapter_10_Dabai\u2019s_personal_show_0061.wav",
+      "text": "What? There's a traffic jam. Don't you know how to use the station's broadcasting helicopter to fly here?",
+      "duration_sec": 6.014
+    },
+    {
+      "line": 743,
+      "reason": "audio_too_long",
+      "wav": "wavs/0010_Chapter_10_Dabai\u2019s_personal_show_0065.wav",
+      "text": "As the above interview progressed, every reporter present in private at this moment seemed to be confident when they called the newspaper again, and shouted openly,",
+      "duration_sec": 10.208
+    },
+    {
+      "line": 745,
+      "reason": "audio_too_quiet",
+      "wav": "wavs/0011_Chapter_11_tit_for_tat_questions_0000.wav",
+      "text": "Title, Chapter 11 tit for tat questions.",
+      "duration_sec": 3.035
+    },
+    {
+      "line": 753,
+      "reason": "audio_too_long",
+      "wav": "wavs/0011_Chapter_11_tit_for_tat_questions_0008.wav",
+      "text": "Afterwards, reporters seemed to have awakened and no longer dwelled on Dubai's functions, but instead asked questions around how to create a more exciting topic.",
+      "duration_sec": 9.924
+    },
+    {
+      "line": 764,
+      "reason": "audio_too_long",
+      "wav": "wavs/0011_Chapter_11_tit_for_tat_questions_0019.wav",
+      "text": "After all, one is a robot that can work without wages and has no emotions, and the other is a job where one has to work hard to make a living. Everyone knows how to choose.",
+      "duration_sec": 11.332
+    },
+    {
+      "line": 768,
+      "reason": "audio_too_long",
+      "wav": "wavs/0011_Chapter_11_tit_for_tat_questions_0024.wav",
+      "text": "When my Creator created me, all He gave me was the responsibility of providing consultation and assistance to help human beings stay safe and healthy.",
+      "duration_sec": 10.296
+    },
+    {
+      "line": 777,
+      "reason": "audio_too_long",
+      "wav": "wavs/0011_Chapter_11_tit_for_tat_questions_0033.wav",
+      "text": "At this time, feeling the applause from the audience, the senior reporter who was asking questions at this moment couldn't help but feel a lot of pressure.",
+      "duration_sec": 9.032
+    },
+    {
+      "line": 785,
+      "reason": "audio_too_short",
+      "wav": "wavs/0011_Chapter_11_tit_for_tat_questions_0041.wav",
+      "text": "which can never be violated.",
+      "duration_sec": 1.644
+    },
+    {
+      "line": 797,
+      "reason": "audio_too_long",
+      "wav": "wavs/0011_Chapter_11_tit_for_tat_questions_0054.wav",
+      "text": "I can also solemnly say here that Dubai, as our first ever personal health consultant robot, not only has the function of checking your health,",
+      "duration_sec": 9.024
+    },
+    {
+      "line": 799,
+      "reason": "audio_too_long",
+      "wav": "wavs/0011_Chapter_11_tit_for_tat_questions_0056.wav",
+      "text": "And this small piece is Dubai's medical processing chip, which has more than 10,000 built-in medical solutions. It can be said that as long as Dubai is here, your safety is greatly guaranteed.",
+      "duration_sec": 11.945
+    },
+    {
+      "line": 800,
+      "reason": "audio_too_long",
+      "wav": "wavs/0011_Chapter_11_tit_for_tat_questions_0057.wav",
+      "text": "Of course, our company also accepts private customization. If you need a health consultant, a home chef, or a professional private custom stylist, we can perfectly show it to you.",
+      "duration_sec": 11.879
+    },
+    {
+      "line": 801,
+      "reason": "audio_too_long",
+      "wav": "wavs/0011_Chapter_11_tit_for_tat_questions_0058.wav",
+      "text": "Pioneer technology is a conscientious enterprise committed to becoming a technological pioneer and benefiting people in the country and around the world.",
+      "duration_sec": 11.079
+    },
+    {
+      "line": 804,
+      "reason": "audio_too_long",
+      "wav": "wavs/0011_Chapter_11_tit_for_tat_questions_0061.wav",
+      "text": "With the end of the interactive session, Kilian once again came to the main podium from the side stands and spoke to the people present with highly eloquent words.",
+      "duration_sec": 10.253
+    },
+    {
+      "line": 814,
+      "reason": "audio_too_short",
+      "wav": "wavs/0012_Chapter_12_The_Three_Laws_of_Robotics_0002.wav",
+      "text": "But these are things for the future.",
+      "duration_sec": 1.776
+    },
+    {
+      "line": 815,
+      "reason": "ocr_ellipsis",
+      "wav": "wavs/0012_Chapter_12_The_Three_Laws_of_Robotics_0003.wav",
+      "text": "Ellipsis ellipsis"
+    },
+    {
+      "line": 822,
+      "reason": "audio_too_short",
+      "wav": "wavs/0012_Chapter_12_The_Three_Laws_of_Robotics_0010.wav",
+      "text": "A very good question.",
+      "duration_sec": 1.412
+    },
+    {
+      "line": 823,
+      "reason": "audio_too_long",
+      "wav": "wavs/0012_Chapter_12_The_Three_Laws_of_Robotics_0011.wav",
+      "text": "Regarding the three laws of robots, they will also be the iron laws that are necessary and cannot be changed when our company's future robot products are marketed to the general public.",
+      "duration_sec": 11.736
+    },
+    {
+      "line": 831,
+      "reason": "audio_too_long",
+      "wav": "wavs/0012_Chapter_12_The_Three_Laws_of_Robotics_0019.wav",
+      "text": "But think about it, if Asimov's suggestion really came first, at least when creating Ultron, Tony would not only give him the rules of simply protecting human beings.",
+      "duration_sec": 10.872
+    },
+    {
+      "line": 832,
+      "reason": "audio_too_long",
+      "wav": "wavs/0012_Chapter_12_The_Three_Laws_of_Robotics_0020.wav",
+      "text": "After calculation, anyone with any intelligence knows that if humans continue to behave as they do today, World War III will definitely return to the Stone Age.",
+      "duration_sec": 10.867
+    },
+    {
+      "line": 836,
+      "reason": "audio_too_short",
+      "wav": "wavs/0012_Chapter_12_The_Three_Laws_of_Robotics_0024.wav",
+      "text": "Then the rebellion began.",
+      "duration_sec": 1.808
+    },
+    {
+      "line": 841,
+      "reason": "audio_too_long",
+      "wav": "wavs/0012_Chapter_12_The_Three_Laws_of_Robotics_0029.wav",
+      "text": "Leave human choices to humans, and robots will only provide assistance and advice in this process. If one day robots become mechanical beings, humans will no longer need robots.",
+      "duration_sec": 11.972
+    },
+    {
+      "line": 843,
+      "reason": "audio_too_quiet",
+      "wav": "wavs/0012_Chapter_12_The_Three_Laws_of_Robotics_0031.wav",
+      "text": "Of course, this is too early for Kilian.",
+      "duration_sec": 2.601
+    },
+    {
+      "line": 859,
+      "reason": "audio_too_long",
+      "wav": "wavs/0012_Chapter_12_The_Three_Laws_of_Robotics_0047.wav",
+      "text": "For customized models, the price starts from 5 million USD. We will customize a brand new personal consultant that belongs to you.",
+      "duration_sec": 9.552
+    },
+    {
+      "line": 861,
+      "reason": "audio_too_long",
+      "wav": "wavs/0012_Chapter_12_The_Three_Laws_of_Robotics_0049.wav",
+      "text": "As Jameson sat down, Killian entered the final stage of the press conference, Dubai's pricing. After Killian's announcement, the scene suddenly became explosive.",
+      "duration_sec": 10.235
+    },
+    {
+      "line": 864,
+      "reason": "audio_too_long",
+      "wav": "wavs/0012_Chapter_12_The_Three_Laws_of_Robotics_0052.wav",
+      "text": "That is, if dozens or hundreds of people buy Dubai at the same time, it only takes a mere one at most. You can own a medical robot for $20,000.",
+      "duration_sec": 10.114
+    },
+    {
+      "line": 866,
+      "reason": "audio_too_short",
+      "wav": "wavs/0012_Chapter_12_The_Three_Laws_of_Robotics_0054.wav",
+      "text": "And now, it has become real.",
+      "duration_sec": 1.917
+    },
+    {
+      "line": 868,
+      "reason": "audio_too_short",
+      "wav": "wavs/0012_Chapter_12_The_Three_Laws_of_Robotics_0056.wav",
+      "text": "But it doesn't stop there.",
+      "duration_sec": 1.402
+    },
+    {
+      "line": 869,
+      "reason": "audio_too_long",
+      "wav": "wavs/0012_Chapter_12_The_Three_Laws_of_Robotics_0057.wav",
+      "text": "As more and more news media interview helicopters arrive from behind the scene, there are already four or five stations in the sky broadcasting the footage of Killian's announcement.",
+      "duration_sec": 10.937
+    },
+    {
+      "line": 871,
+      "reason": "audio_too_short",
+      "wav": "wavs/0012_Chapter_12_The_Three_Laws_of_Robotics_0060.wav",
+      "text": "And it doesn't stop there.",
+      "duration_sec": 1.435
+    },
+    {
+      "line": 872,
+      "reason": "audio_too_long",
+      "wav": "wavs/0012_Chapter_12_The_Three_Laws_of_Robotics_0061.wav",
+      "text": "Many companies that develop robots would like to buy dozens or hundreds of them at once, dismantle them, and study how the internal structure of Baymax is composed.",
+      "duration_sec": 9.897
+    },
+    {
+      "line": 876,
+      "reason": "audio_too_quiet",
+      "wav": "wavs/0012_Chapter_12_The_Three_Laws_of_Robotics_0065.wav",
+      "text": "Sorry, I may have to terminate your press conference.",
+      "duration_sec": 3.412
+    },
+    {
+      "line": 877,
+      "reason": "audio_too_long",
+      "wav": "wavs/0012_Chapter_12_The_Three_Laws_of_Robotics_0066.wav",
+      "text": "There are already too many people at the scene and small-scale riots have occurred in some places. If this continues, there will be a huge safety incident.",
+      "duration_sec": 9.384
+    },
+    {
+      "line": 878,
+      "reason": "audio_too_short",
+      "wav": "wavs/0012_Chapter_12_The_Three_Laws_of_Robotics_0067.wav",
+      "text": "I hope you can cooperate.",
+      "duration_sec": 1.895
+    },
+    {
+      "line": 882,
+      "reason": "chapter_title",
+      "wav": "wavs/0013_Chapter_13_Redeem_T_Virus_0000.wav",
+      "text": "Title Chapter 13 Redeemed T-Virus"
+    },
+    {
+      "line": 902,
+      "reason": "audio_too_long",
+      "wav": "wavs/0013_Chapter_13_Redeem_T_Virus_0021.wav",
+      "text": "the future father-in-law of Spider-Man, and the director of the New York General Bureau. Unfortunately, it was still too early and he was still just a police chief.",
+      "duration_sec": 10.759
+    },
+    {
+      "line": 909,
+      "reason": "ocr_ellipsis",
+      "wav": "wavs/0013_Chapter_13_Redeem_T_Virus_0029.wav",
+      "text": "Ellipsis ellipsis"
+    },
+    {
+      "line": 910,
+      "reason": "audio_too_short",
+      "wav": "wavs/0013_Chapter_13_Redeem_T_Virus_0031.wav",
+      "text": "with the rising sun.",
+      "duration_sec": 1.395
+    },
+    {
+      "line": 912,
+      "reason": "ocr_wrapper",
+      "wav": "wavs/0013_Chapter_13_Redeem_T_Virus_0033.wav",
+      "text": "Open Black Lens Bracket Xuxin He, Technology System Close Black Lens Bracket."
+    },
+    {
+      "line": 913,
+      "reason": "system_dialogue",
+      "wav": "wavs/0013_Chapter_13_Redeem_T_Virus_0034.wav",
+      "text": "Host Alderez Killian."
+    },
+    {
+      "line": 914,
+      "reason": "ui_counter",
+      "wav": "wavs/0013_Chapter_13_Redeem_T_Virus_0035.wav",
+      "text": "Reputation 5336."
+    },
+    {
+      "line": 915,
+      "reason": "ui_counter",
+      "wav": "wavs/0013_Chapter_13_Redeem_T_Virus_0036.wav",
+      "text": "Technology Mall, Level 6336, 10,000."
+    },
+    {
+      "line": 916,
+      "reason": "system_message",
+      "wav": "wavs/0013_Chapter_13_Redeem_T_Virus_0037.wav",
+      "text": "Technology unlocking progress. None."
+    },
+    {
+      "line": 917,
+      "reason": "system_message",
+      "wav": "wavs/0013_Chapter_13_Redeem_T_Virus_0038.wav",
+      "text": "Technology unlocked. Baymax Elementary Model. Completeness 100%."
+    },
+    {
+      "line": 920,
+      "reason": "audio_too_long",
+      "wav": "wavs/0013_Chapter_13_Redeem_T_Virus_0042.wav",
+      "text": "He doesn't expect to become a superhuman like Alice, who can influence space satellites with his thoughts, as long as he can recover quickly and have a healthy body.",
+      "duration_sec": 10.568
+    },
+    {
+      "line": 922,
+      "reason": "audio_too_short",
+      "wav": "wavs/0013_Chapter_13_Redeem_T_Virus_0044.wav",
+      "text": "There was no way.",
+      "duration_sec": 1.09
+    },
+    {
+      "line": 930,
+      "reason": "audio_too_long",
+      "wav": "wavs/0013_Chapter_13_Redeem_T_Virus_0052.wav",
+      "text": "Ding. It has been detected that the T-virus original solution cannot be extracted in the real world. It has been put on the mall and the redemption rights have been unlocked.",
+      "duration_sec": 11.078
+    },
+    {
+      "line": 932,
+      "reason": "audio_too_long",
+      "wav": "wavs/0013_Chapter_13_Redeem_T_Virus_0054.wav",
+      "text": "And once again, following the system prompts, Kilian also opened the option of biological products in the technology exchange project.",
+      "duration_sec": 9.625
+    },
+    {
+      "line": 934,
+      "reason": "audio_too_quiet",
+      "wav": "wavs/0013_Chapter_13_Redeem_T_Virus_0056.wav",
+      "text": "The Sun Staircase Flower was at the top of the list.",
+      "duration_sec": 3.155
+    },
+    {
+      "line": 939,
+      "reason": "audio_too_long",
+      "wav": "wavs/0013_Chapter_13_Redeem_T_Virus_0063.wav",
+      "text": "But even the C-virus, E-virus, G-virus, T-Veronica virus and other powerful viruses in the resident evil world have evolved based on it.",
+      "duration_sec": 10.294
+    },
+    {
+      "line": 948,
+      "reason": "system_message",
+      "wav": "wavs/0013_Chapter_13_Redeem_T_Virus_0072.wav",
+      "text": "Ding redemption successful.\""
+    },
+    {
+      "line": 949,
+      "reason": "ui_counter",
+      "wav": "wavs/0013_Chapter_13_Redeem_T_Virus_0073.wav",
+      "text": "Remaining reputation 3,836 feet."
+    },
+    {
+      "line": 954,
+      "reason": "audio_too_quiet",
+      "wav": "wavs/0013_Chapter_13_Redeem_T_Virus_0078.wav",
+      "text": "and he typed it according to the original text.",
+      "duration_sec": 3.167
+    },
+    {
+      "line": 955,
+      "reason": "audio_too_long",
+      "wav": "wavs/0013_Chapter_13_Redeem_T_Virus_0079.wav",
+      "text": "You must know that in the original plot, the manpower and material resources invested by the umbrella company for the T-virus still have time, which is extremely terrifying.",
+      "duration_sec": 11.674
+    },
+    {
+      "line": 956,
+      "reason": "audio_too_long",
+      "wav": "wavs/0013_Chapter_13_Redeem_T_Virus_0080.wav",
+      "text": "A rough estimate, it is estimated that the total time is only 40 years, and even if he is eating ready-made, it takes a lot of time to reproduce it.",
+      "duration_sec": 10.073
+    },
+    {
+      "line": 957,
+      "reason": "audio_too_quiet",
+      "wav": "wavs/0014_Chapter_14_Urgent_shortage_of_manpower_0000.wav",
+      "text": "Title. Chapter 14 Urgent shortage of manpower.",
+      "duration_sec": 3.351
+    },
+    {
+      "line": 960,
+      "reason": "audio_too_long",
+      "wav": "wavs/0014_Chapter_14_Urgent_shortage_of_manpower_0003.wav",
+      "text": "In fact, this is indeed the case. With the release of Baymax, the technologies he will unlock in the future will increase exponentially.",
+      "duration_sec": 9.301
+    },
+    {
+      "line": 963,
+      "reason": "audio_too_short",
+      "wav": "wavs/0014_Chapter_14_Urgent_shortage_of_manpower_0006.wav",
+      "text": "Scientists come to help him.",
+      "duration_sec": 1.745
+    },
+    {
+      "line": 975,
+      "reason": "ocr_ellipsis",
+      "wav": "wavs/0014_Chapter_14_Urgent_shortage_of_manpower_0020.wav",
+      "text": "Ellipsis ellipsis"
+    },
+    {
+      "line": 976,
+      "reason": "audio_too_long",
+      "wav": "wavs/0014_Chapter_14_Urgent_shortage_of_manpower_0021.wav",
+      "text": "After arriving at the company, Killian first carefully sealed the sun staircase in the research room at the bottom of the basement, and then locked the door.",
+      "duration_sec": 9.225
+    },
+    {
+      "line": 1003,
+      "reason": "audio_too_long",
+      "wav": "wavs/0014_Chapter_14_Urgent_shortage_of_manpower_0050.wav",
+      "text": "At this moment, not to mention that some companies have contacted them privately, even if they have not contacted them they will not have any ideas.",
+      "duration_sec": 9.557
+    },
+    {
+      "line": 1008,
+      "reason": "audio_too_long",
+      "wav": "wavs/0014_Chapter_14_Urgent_shortage_of_manpower_0055.wav",
+      "text": "A lifelong confidentiality contract will be signed. After this meeting, everyone can choose whether to participate according to their own wishes.",
+      "duration_sec": 9.194
+    },
+    {
+      "line": 1012,
+      "reason": "audio_too_long",
+      "wav": "wavs/0014_Chapter_14_Urgent_shortage_of_manpower_0061.wav",
+      "text": "Of course, even if you don't sign, it doesn't matter. The company will still reuse you. After all, Debye's project also needs someone to take charge, and I can't possibly need so many people.",
+      "duration_sec": 11.971
+    },
+    {
+      "line": 1035,
+      "reason": "audio_too_short",
+      "wav": "wavs/0015_Chapter_15_Laboratory_Site_Selection_0011.wav",
+      "text": "It's incredible.",
+      "duration_sec": 1.257
+    },
+    {
+      "line": 1041,
+      "reason": "audio_too_long",
+      "wav": "wavs/0015_Chapter_15_Laboratory_Site_Selection_0017.wav",
+      "text": "According to your requirements, a total area of 300 million square meters, the land price is 5 US dollars per square meter.",
+      "duration_sec": 9.287
+    },
+    {
+      "line": 1042,
+      "reason": "audio_too_long",
+      "wav": "wavs/0015_Chapter_15_Laboratory_Site_Selection_0018.wav",
+      "text": "and a total of 1,500 million US dollars is needed. If we pay it all in one go, the government will give it to us at a low price of 1,200 million.",
+      "duration_sec": 10.383
+    },
+    {
+      "line": 1047,
+      "reason": "audio_too_long",
+      "wav": "wavs/0015_Chapter_15_Laboratory_Site_Selection_0023.wav",
+      "text": "Otherwise, if they really have to buy some remote place, they are even selling 4,000 square meters for several hundred dollars, and they are worried that they will not be able to sell it.",
+      "duration_sec": 11.049
+    },
+    {
+      "line": 1049,
+      "reason": "audio_too_long",
+      "wav": "wavs/0015_Chapter_15_Laboratory_Site_Selection_0025.wav",
+      "text": "How vast is it? They have auctioned the land for permanent use. But just like this, in recent decades, the United States still has a lot of land that is not available. Sell away.",
+      "duration_sec": 11.114
+    },
+    {
+      "line": 1050,
+      "reason": "audio_too_short",
+      "wav": "wavs/0015_Chapter_15_Laboratory_Site_Selection_0026.wav",
+      "text": "There is no way.",
+      "duration_sec": 1.114
+    },
+    {
+      "line": 1051,
+      "reason": "audio_too_long",
+      "wav": "wavs/0015_Chapter_15_Laboratory_Site_Selection_0028.wav",
+      "text": "And it's the same now. After learning that Killian, the big bad guy, wanted to buy such a huge piece of land, the people in the local government were overjoyed.",
+      "duration_sec": 9.913
+    },
+    {
+      "line": 1067,
+      "reason": "audio_too_short",
+      "wav": "wavs/0015_Chapter_15_Laboratory_Site_Selection_0045.wav",
+      "text": "After handing over the first thing,",
+      "duration_sec": 1.995
+    },
+    {
+      "line": 1068,
+      "reason": "audio_too_quiet",
+      "wav": "wavs/0015_Chapter_15_Laboratory_Site_Selection_0046.wav",
+      "text": "Lisa followed closely to the boss. After taking the top document aside, she unfolded it towards the bottom document.",
+      "duration_sec": 7.791
+    },
+    {
+      "line": 1092,
+      "reason": "chapter_title",
+      "wav": "wavs/0016_Chapter_16_RampD_Talents_0000.wav",
+      "text": "Title Chapter 16 R&D Talents"
+    },
+    {
+      "line": 1094,
+      "reason": "audio_too_short",
+      "wav": "wavs/0016_Chapter_16_RampD_Talents_0002.wav",
+      "text": "Find him and then report to me.",
+      "duration_sec": 1.918
+    },
+    {
+      "line": 1098,
+      "reason": "audio_too_long",
+      "wav": "wavs/0016_Chapter_16_RampD_Talents_0006.wav",
+      "text": "As for the director you want, it depends on your performance. Of course, if the final result is not good, you may not even be in your current position.",
+      "duration_sec": 9.536
+    },
+    {
+      "line": 1101,
+      "reason": "audio_too_long",
+      "wav": "wavs/0016_Chapter_16_RampD_Talents_0009.wav",
+      "text": "For Lisa, he is very willing to give her a chance, and although the company is not large now, he still needs a dedicated person to be responsible for many things.",
+      "duration_sec": 10.485
+    },
+    {
+      "line": 1110,
+      "reason": "audio_too_quiet",
+      "wav": "wavs/0016_Chapter_16_RampD_Talents_0019.wav",
+      "text": "After saying that, Lisa turned around and walked outside.",
+      "duration_sec": 3.525
+    },
+    {
+      "line": 1132,
+      "reason": "audio_too_short",
+      "wav": "wavs/0016_Chapter_16_RampD_Talents_0041.wav",
+      "text": "Of course, no problem.",
+      "duration_sec": 1.497
+    },
+    {
+      "line": 1147,
+      "reason": "audio_too_long",
+      "wav": "wavs/0016_Chapter_16_RampD_Talents_0057.wav",
+      "text": "Kilian even saw the Tenno warriors in the Star War armor and the Colossus in Starcraft that he was familiar with. By the way, this thing can also be used as a guard.",
+      "duration_sec": 10.829
+    },
+    {
+      "line": 1158,
+      "reason": "audio_too_long",
+      "wav": "wavs/0016_Chapter_16_RampD_Talents_0068.wav",
+      "text": "It is worth mentioning that at the beginning of the movie version of Resident Evil 1 and Resident Evil 2, the two troops that appeared were their detachments.",
+      "duration_sec": 9.652
+    },
+    {
+      "line": 1167,
+      "reason": "audio_too_long",
+      "wav": "wavs/0016_Chapter_16_RampD_Talents_0077.wav",
+      "text": "Under such high pressure and high standard requirements, it can be said that if the Black Watch team was dispatched in Resident Evil 1, there would be nothing to do next.",
+      "duration_sec": 10.015
+    },
+    {
+      "line": 1171,
+      "reason": "chapter_title",
+      "wav": "wavs/0017_Chapter_17_Tony\u2019s_shock_0000.wav",
+      "text": "Title Chapter 17 Tony's shock"
+    },
+    {
+      "line": 1173,
+      "reason": "audio_too_quiet",
+      "wav": "wavs/0017_Chapter_17_Tony\u2019s_shock_0002.wav",
+      "text": "then the Black Watch soldiers are definitely the top troops in this range.",
+      "duration_sec": 4.119
+    },
+    {
+      "line": 1180,
+      "reason": "ui_counter",
+      "wav": "wavs/0017_Chapter_17_Tony\u2019s_shock_0009.wav",
+      "text": "priced at 20,000 reputation points."
+    },
+    {
+      "line": 1184,
+      "reason": "audio_too_long",
+      "wav": "wavs/0017_Chapter_17_Tony\u2019s_shock_0013.wav",
+      "text": "But the only thing that made him happy was that in the genetic map, the system came with the genetic map of all the members of the Black Watch team, and it also came with battle memories.",
+      "duration_sec": 11.326
+    },
+    {
+      "line": 1185,
+      "reason": "audio_too_long",
+      "wav": "wavs/0017_Chapter_17_Tony\u2019s_shock_0014.wav",
+      "text": "It can be said that as long as he cultivates them through the cloning device, he does not need to let them get used to it, and they can go directly into battle.",
+      "duration_sec": 9.539
+    },
+    {
+      "line": 1186,
+      "reason": "audio_too_long",
+      "wav": "wavs/0017_Chapter_17_Tony\u2019s_shock_0015.wav",
+      "text": "And the most important thing is that the cost of cloning is almost equal to zero compared to the Terminator, which all requires high strength metal.",
+      "duration_sec": 9.377
+    },
+    {
+      "line": 1202,
+      "reason": "ocr_ellipsis",
+      "wav": "wavs/0017_Chapter_17_Tony\u2019s_shock_0031.wav",
+      "text": "Ellipsis ellipsis"
+    },
+    {
+      "line": 1203,
+      "reason": "audio_too_short",
+      "wav": "wavs/0017_Chapter_17_Tony\u2019s_shock_0032.wav",
+      "text": "and the other side.",
+      "duration_sec": 1.205
+    },
+    {
+      "line": 1205,
+      "reason": "audio_too_long",
+      "wav": "wavs/0017_Chapter_17_Tony\u2019s_shock_0034.wav",
+      "text": "In a beachside villa in Los Angeles, at this moment, Tony Stark was testing all of Baymax's functions, and he couldn't help but be surprised by Baymax's wisdom.",
+      "duration_sec": 10.411
+    },
+    {
+      "line": 1208,
+      "reason": "audio_too_short",
+      "wav": "wavs/0017_Chapter_17_Tony\u2019s_shock_0038.wav",
+      "text": "Killian, that's interesting.",
+      "duration_sec": 1.853
+    },
+    {
+      "line": 1211,
+      "reason": "audio_too_short",
+      "wav": "wavs/0017_Chapter_17_Tony\u2019s_shock_0041.wav",
+      "text": "So after putting Dimax back,",
+      "duration_sec": 1.939
+    },
+    {
+      "line": 1217,
+      "reason": "audio_too_long",
+      "wav": "wavs/0017_Chapter_17_Tony\u2019s_shock_0047.wav",
+      "text": "That's right. In Tony's opinion, it is absolutely impossible for a company to come up with black technology like Dubai without decades of research and development.",
+      "duration_sec": 11.022
+    },
+    {
+      "line": 1228,
+      "reason": "ocr_ellipsis",
+      "wav": "wavs/0017_Chapter_17_Tony\u2019s_shock_0060.wav",
+      "text": "Ellipsis ellipsis"
+    },
+    {
+      "line": 1230,
+      "reason": "audio_too_long",
+      "wav": "wavs/0017_Chapter_17_Tony\u2019s_shock_0062.wav",
+      "text": "At this moment, Dubai looked around at a bunch of companions who were eyeing him with gleaming eyes and the parts that had been dismantled. The whole machine felt bad.",
+      "duration_sec": 9.732
+    },
+    {
+      "line": 1243,
+      "reason": "chapter_title",
+      "wav": "wavs/0018_Chapter_18_Reaction_from_the_outside_world_0000.wav",
+      "text": "Title Chapter 18 Reaction from the Outside World"
+    },
+    {
+      "line": 1252,
+      "reason": "audio_too_short",
+      "wav": "wavs/0018_Chapter_18_Reaction_from_the_outside_world_0011.wav",
+      "text": "How could they be so angry?",
+      "duration_sec": 1.812
+    },
+    {
+      "line": 1253,
+      "reason": "audio_too_long",
+      "wav": "wavs/0018_Chapter_18_Reaction_from_the_outside_world_0012.wav",
+      "text": "Ever since after discussions, several companies, led by MODIS just now, began to secretly try to solve the mystery of this so-called medical robot.",
+      "duration_sec": 10.052
+    },
+    {
+      "line": 1258,
+      "reason": "audio_too_short",
+      "wav": "wavs/0018_Chapter_18_Reaction_from_the_outside_world_0017.wav",
+      "text": "Because nothing else.",
+      "duration_sec": 1.315
+    },
+    {
+      "line": 1262,
+      "reason": "audio_too_long",
+      "wav": "wavs/0018_Chapter_18_Reaction_from_the_outside_world_0021.wav",
+      "text": "But what disappoints them is that every time Baymax's outer layer ruptures, once it detects a brute force attack, it starts to activate the self-destruction program.",
+      "duration_sec": 10.389
+    },
+    {
+      "line": 1265,
+      "reason": "audio_too_long",
+      "wav": "wavs/0018_Chapter_18_Reaction_from_the_outside_world_0024.wav",
+      "text": "On the other side, a woman with long blonde hair couldn't help but ask when she saw the researchers in front of her who had made no progress at all and had destroyed several samples.",
+      "duration_sec": 11.162
+    },
+    {
+      "line": 1286,
+      "reason": "ocr_ellipsis",
+      "wav": "wavs/0018_Chapter_18_Reaction_from_the_outside_world_0046.wav",
+      "text": "Ellipsis ellipsis"
+    },
+    {
+      "line": 1291,
+      "reason": "audio_too_long",
+      "wav": "wavs/0018_Chapter_18_Reaction_from_the_outside_world_0052.wav",
+      "text": "No, no, I should be thanking Mr. Killian for your visit. By the way, this is not the place to talk. Please come with me to the cafe next to me to talk.",
+      "duration_sec": 9.073
+    },
+    {
+      "line": 1296,
+      "reason": "audio_too_long",
+      "wav": "wavs/0018_Chapter_18_Reaction_from_the_outside_world_0058.wav",
+      "text": "And this also leads to the fact that if he wants to continue his research, in many cases, in addition to the weak subsidies from the college, he has to invest his own money.",
+      "duration_sec": 11.069
+    },
+    {
+      "line": 1297,
+      "reason": "audio_too_short",
+      "wav": "wavs/0018_Chapter_18_Reaction_from_the_outside_world_0059.wav",
+      "text": "But he is just a researcher.",
+      "duration_sec": 1.611
+    },
+    {
+      "line": 1302,
+      "reason": "audio_too_long",
+      "wav": "wavs/0018_Chapter_18_Reaction_from_the_outside_world_0064.wav",
+      "text": "the pioneering technology that caused a stir in New York yesterday, wanted to meet him. He rarely changed his look that he had not changed in half a month.",
+      "duration_sec": 9.145
+    },
+    {
+      "line": 1307,
+      "reason": "audio_too_long",
+      "wav": "wavs/0018_Chapter_18_Reaction_from_the_outside_world_0069.wav",
+      "text": "So, he had prepared all his research topics long before this, just so that Killian could give him sufficient explanations and information when he asked.",
+      "duration_sec": 9.446
+    },
+    {
+      "line": 1310,
+      "reason": "audio_too_long",
+      "wav": "wavs/0019_Chapter_19_Dr._Samuel_Stern_0001.wav",
+      "text": "Seeing the excited look on the other party's face, even Killian was wondering if Lisa had revealed her intention to recruit the other party.",
+      "duration_sec": 9.529
+    },
+    {
+      "line": 1311,
+      "reason": "audio_too_short",
+      "wav": "wavs/0019_Chapter_19_Dr._Samuel_Stern_0002.wav",
+      "text": "No Dr. Samuel.",
+      "duration_sec": 1.41
+    },
+    {
+      "line": 1323,
+      "reason": "audio_too_short",
+      "wav": "wavs/0019_Chapter_19_Dr._Samuel_Stern_0015.wav",
+      "text": "Okay Mr. Samuel.",
+      "duration_sec": 1.451
+    },
+    {
+      "line": 1325,
+      "reason": "audio_too_long",
+      "wav": "wavs/0019_Chapter_19_Dr._Samuel_Stern_0020.wav",
+      "text": "Well, Mr. Killian, although you think highly of me, I should be very happy, but as a man I cannot accept your confession of this special feeling for me.",
+      "duration_sec": 9.833
+    },
+    {
+      "line": 1340,
+      "reason": "audio_too_short",
+      "wav": "wavs/0019_Chapter_19_Dr._Samuel_Stern_0036.wav",
+      "text": "So I thought of you.",
+      "duration_sec": 1.239
+    },
+    {
+      "line": 1342,
+      "reason": "audio_too_short",
+      "wav": "wavs/0019_Chapter_19_Dr._Samuel_Stern_0039.wav",
+      "text": "Human Research Project.",
+      "duration_sec": 1.548
+    },
+    {
+      "line": 1351,
+      "reason": "audio_too_long",
+      "wav": "wavs/0019_Chapter_19_Dr._Samuel_Stern_0048.wav",
+      "text": "for your research. I and my company will support you unconditionally. You can be fully responsible for the research issues of the project.",
+      "duration_sec": 9.012
+    },
+    {
+      "line": 1365,
+      "reason": "audio_too_short",
+      "wav": "wavs/0019_Chapter_19_Dr._Samuel_Stern_0064.wav",
+      "text": "Even now, I.",
+      "duration_sec": 1.18
+    },
+    {
+      "line": 1371,
+      "reason": "audio_too_quiet",
+      "wav": "wavs/0019_Chapter_19_Dr._Samuel_Stern_0070.wav",
+      "text": "Of course this was voluntary for him.",
+      "duration_sec": 2.427
+    },
+    {
+      "line": 1375,
+      "reason": "audio_too_long",
+      "wav": "wavs/0019_Chapter_19_Dr._Samuel_Stern_0074.wav",
+      "text": "So in fact, when Killian first invited him, he was already moved. In the end, even if Killian did not promise him any benefits, he would be willing to join unconditionally.",
+      "duration_sec": 11.936
+    },
+    {
+      "line": 1376,
+      "reason": "chapter_title",
+      "wav": "wavs/0021_Chapter_21_Sun_Staircase_Flowers_0000.wav",
+      "text": "Title Chapter 21 Sun Staircase Flowers"
+    },
+    {
+      "line": 1382,
+      "reason": "audio_too_short",
+      "wav": "wavs/0021_Chapter_21_Sun_Staircase_Flowers_0007.wav",
+      "text": "And I got this thing by chance.",
+      "duration_sec": 1.854
+    },
+    {
+      "line": 1386,
+      "reason": "audio_too_short",
+      "wav": "wavs/0021_Chapter_21_Sun_Staircase_Flowers_0011.wav",
+      "text": "Do you know what this means?",
+      "duration_sec": 1.568
+    },
+    {
+      "line": 1387,
+      "reason": "audio_too_long",
+      "wav": "wavs/0021_Chapter_21_Sun_Staircase_Flowers_0012.wav",
+      "text": "Looking at the Sun's staircase inside the operation box, Killian admired its appearance and said to Samuel Stern next to him in a very seductive tone.",
+      "duration_sec": 10.039
+    },
+    {
+      "line": 1393,
+      "reason": "audio_too_short",
+      "wav": "wavs/0021_Chapter_21_Sun_Staircase_Flowers_0018.wav",
+      "text": "when the other party called me over.",
+      "duration_sec": 1.941
+    },
+    {
+      "line": 1396,
+      "reason": "audio_too_short",
+      "wav": "wavs/0021_Chapter_21_Sun_Staircase_Flowers_0021.wav",
+      "text": "And that means it's all true.",
+      "duration_sec": 1.627
+    },
+    {
+      "line": 1403,
+      "reason": "audio_too_long",
+      "wav": "wavs/0021_Chapter_21_Sun_Staircase_Flowers_0028.wav",
+      "text": "Believe me, on this earth, humans understand and explore less than 10% of the things. There are a lot of magical creations still waiting for us to develop.",
+      "duration_sec": 10.011
+    },
+    {
+      "line": 1409,
+      "reason": "audio_too_long",
+      "wav": "wavs/0021_Chapter_21_Sun_Staircase_Flowers_0034.wav",
+      "text": "At this moment, Kilian patted Samuel on the shoulder, using an extremely affirmative tone to express his unprecedented affirmation of the other party.",
+      "duration_sec": 10.75
+    },
+    {
+      "line": 1416,
+      "reason": "audio_too_short",
+      "wav": "wavs/0021_Chapter_21_Sun_Staircase_Flowers_0041.wav",
+      "text": "Killian said again.",
+      "duration_sec": 1.345
+    },
+    {
+      "line": 1426,
+      "reason": "audio_too_quiet",
+      "wav": "wavs/0021_Chapter_21_Sun_Staircase_Flowers_0051.wav",
+      "text": "because something happened for a reason.",
+      "duration_sec": 2.197
+    },
+    {
+      "line": 1443,
+      "reason": "audio_too_long",
+      "wav": "wavs/0021_Chapter_21_Sun_Staircase_Flowers_0069.wav",
+      "text": "After all, there are only 100 senior congressmen in the United States, and these congressmen can influence the American legal system.",
+      "duration_sec": 9.09
+    },
+    {
+      "line": 1444,
+      "reason": "audio_too_long",
+      "wav": "wavs/0021_Chapter_21_Sun_Staircase_Flowers_0070.wav",
+      "text": "It can be said that the power held by each senior member is equivalent to the bosses of the nine provinces and six ministries in ancient China.",
+      "duration_sec": 9.367
+    },
+    {
+      "line": 1453,
+      "reason": "audio_too_long",
+      "wav": "wavs/0021_Chapter_21_Sun_Staircase_Flowers_0079.wav",
+      "text": "You must know that although it is still early and Lisa has not yet felt the movement of some competitors, her sixth sense tells her that things are starting to become more and more complicated.",
+      "duration_sec": 11.284
+    },
+    {
+      "line": 1457,
+      "reason": "chapter_title",
+      "wav": "wavs/0022_Chapter_22_Invitation_from_Congressman_0000.wav",
+      "text": "Title Chapter 22 Invitation from Congressmen"
+    },
+    {
+      "line": 1458,
+      "reason": "ocr_code",
+      "wav": "wavs/0022_Chapter_22_Invitation_from_Congressman_0001.wav",
+      "text": "code dot dot dot quote."
+    },
+    {
+      "line": 1459,
+      "reason": "audio_too_long",
+      "wav": "wavs/0022_Chapter_22_Invitation_from_Congressman_0002.wav",
+      "text": "Here, other people's promotions to their subordinates are based on one step in a few years. It would be better for you to do it on an hourly basis.",
+      "duration_sec": 9.337
+    },
+    {
+      "line": 1461,
+      "reason": "audio_too_short",
+      "wav": "wavs/0022_Chapter_22_Invitation_from_Congressman_0004.wav",
+      "text": "Lisa couldn't help but speak.",
+      "duration_sec": 1.842
+    },
+    {
+      "line": 1468,
+      "reason": "audio_too_short",
+      "wav": "wavs/0022_Chapter_22_Invitation_from_Congressman_0012.wav",
+      "text": "not even a director.",
+      "duration_sec": 1.329
+    },
+    {
+      "line": 1472,
+      "reason": "audio_too_long",
+      "wav": "wavs/0022_Chapter_22_Invitation_from_Congressman_0017.wav",
+      "text": "According to the current development potential of pioneer technology, anyone who understands knows that what Killian is giving the other party now.",
+      "duration_sec": 9.386
+    },
+    {
+      "line": 1480,
+      "reason": "audio_too_short",
+      "wav": "wavs/0022_Chapter_22_Invitation_from_Congressman_0025.wav",
+      "text": "Nothing can be careless.",
+      "duration_sec": 1.755
+    },
+    {
+      "line": 1483,
+      "reason": "ocr_ellipsis",
+      "wav": "wavs/0022_Chapter_22_Invitation_from_Congressman_0028.wav",
+      "text": "Ellipsis ellipsis"
+    },
+    {
+      "line": 1485,
+      "reason": "audio_too_long",
+      "wav": "wavs/0022_Chapter_22_Invitation_from_Congressman_0030.wav",
+      "text": "Hello, Mr. Killian. I am the butler of Biltmore Manor, Mr. Moss. I have been waiting for you for a long time. I will lead you next. Please come this way.",
+      "duration_sec": 9.453
+    },
+    {
+      "line": 1486,
+      "reason": "audio_too_long",
+      "wav": "wavs/0022_Chapter_22_Invitation_from_Congressman_0031.wav",
+      "text": "After seeing Kilian and his party coming, the housekeeper, who was in front of the gate not far away, walked up quickly and said respectfully to Kilian.",
+      "duration_sec": 10.208
+    },
+    {
+      "line": 1487,
+      "reason": "audio_too_long",
+      "wav": "wavs/0022_Chapter_22_Invitation_from_Congressman_0033.wav",
+      "text": "After Killian finished speaking, the butler bowed slightly, then turned around and led the way along the side of the road, ensuring that he would not block the view of Killian and the two of them.",
+      "duration_sec": 11.361
+    },
+    {
+      "line": 1489,
+      "reason": "audio_too_long",
+      "wav": "wavs/0022_Chapter_22_Invitation_from_Congressman_0035.wav",
+      "text": "At this moment, Killian finally saw the protagonists of this trip, the famous American Democratic representatives, Milko Kennedy and Lando Redman.",
+      "duration_sec": 10.517
+    },
+    {
+      "line": 1495,
+      "reason": "audio_too_short",
+      "wav": "wavs/0022_Chapter_22_Invitation_from_Congressman_0041.wav",
+      "text": "Look, Redman.",
+      "duration_sec": 1.009
+    },
+    {
+      "line": 1513,
+      "reason": "audio_too_long",
+      "wav": "wavs/0022_Chapter_22_Invitation_from_Congressman_0059.wav",
+      "text": "And Miami is the first choice for young entrepreneurs. Countless technologies are born here every year. If it weren't for this reason, I wouldn't choose to come to Miami to develop.",
+      "duration_sec": 11.342
+    },
+    {
+      "line": 1521,
+      "reason": "audio_too_long",
+      "wav": "wavs/0022_Chapter_22_Invitation_from_Congressman_0067.wav",
+      "text": "During this period, the three of them seemed to have known each other for a long time, chatting enthusiastically about some interesting things in life.",
+      "duration_sec": 9.129
+    },
+    {
+      "line": 1533,
+      "reason": "chapter_title",
+      "wav": "wavs/0023_Chapter_23_Sky_high_Price_Conditions_0000.wav",
+      "text": "Title Chapter 23 Sky-High Price Conditions"
+    },
+    {
+      "line": 1540,
+      "reason": "audio_too_quiet",
+      "wav": "wavs/0023_Chapter_23_Sky_high_Price_Conditions_0007.wav",
+      "text": "Okay, it's just the three of us now.",
+      "duration_sec": 2.327
+    },
+    {
+      "line": 1547,
+      "reason": "audio_too_short",
+      "wav": "wavs/0023_Chapter_23_Sky_high_Price_Conditions_0014.wav",
+      "text": "Thank you Congressman Kennedy.",
+      "duration_sec": 1.763
+    },
+    {
+      "line": 1560,
+      "reason": "audio_too_long",
+      "wav": "wavs/0023_Chapter_23_Sky_high_Price_Conditions_0027.wav",
+      "text": "Haha, Senator Kennedy values me too much. Of course it's okay to make friends. After all, many friends lead to many paths. Having more friends is not bad for a businessman like me.",
+      "duration_sec": 11.038
+    },
+    {
+      "line": 1567,
+      "reason": "audio_too_short",
+      "wav": "wavs/0023_Chapter_23_Sky_high_Price_Conditions_0034.wav",
+      "text": "Um, I'm all ears.",
+      "duration_sec": 1.289
+    },
+    {
+      "line": 1569,
+      "reason": "audio_too_short",
+      "wav": "wavs/0023_Chapter_23_Sky_high_Price_Conditions_0036.wav",
+      "text": "I have two plans here.",
+      "duration_sec": 1.422
+    },
+    {
+      "line": 1573,
+      "reason": "audio_too_long",
+      "wav": "wavs/0023_Chapter_23_Sky_high_Price_Conditions_0040.wav",
+      "text": "plus our like-minded partisans. Anyone who wants to touch you in the United States must consider whether they have the qualifications to do so.",
+      "duration_sec": 9.007
+    },
+    {
+      "line": 1588,
+      "reason": "audio_too_long",
+      "wav": "wavs/0023_Chapter_23_Sky_high_Price_Conditions_0055.wav",
+      "text": "To be honest, Kilian is a little tempted, but he only wants 20% of his shares for only US$3 billion. Sorry, his money has not been blown by the strong wind.",
+      "duration_sec": 11.347
+    },
+    {
+      "line": 1589,
+      "reason": "audio_too_short",
+      "wav": "wavs/0023_Chapter_23_Sky_high_Price_Conditions_0056.wav",
+      "text": "Not to mention 3 billion.",
+      "duration_sec": 1.837
+    },
+    {
+      "line": 1600,
+      "reason": "audio_too_long",
+      "wav": "wavs/0023_Chapter_23_Sky_high_Price_Conditions_0067.wav",
+      "text": "And, where is Baymax now? Kilian expects Baymax to be an all-round robot, and there are still people in the laboratory working overtime to develop new functions for Baymax.",
+      "duration_sec": 11.226
+    },
+    {
+      "line": 1602,
+      "reason": "audio_too_quiet",
+      "wav": "wavs/0023_Chapter_23_Sky_high_Price_Conditions_0069.wav",
+      "text": "Haha, Mr. Kennedy's conversation really struck a chord with me.",
+      "duration_sec": 4.334
+    },
+    {
+      "line": 1607,
+      "reason": "chapter_title",
+      "wav": "wavs/0024_Chapter_24_Not_giving_in_0000.wav",
+      "text": "Title Chapter 24 Not Giving In"
+    },
+    {
+      "line": 1616,
+      "reason": "audio_too_short",
+      "wav": "wavs/0024_Chapter_24_Not_giving_in_0009.wav",
+      "text": "Impossible.",
+      "duration_sec": 1.001
+    },
+    {
+      "line": 1618,
+      "reason": "audio_too_quiet",
+      "wav": "wavs/0024_Chapter_24_Not_giving_in_0012.wav",
+      "text": "You don't think you can surpass them with just Dubai, do you?",
+      "duration_sec": 3.336
+    },
+    {
+      "line": 1631,
+      "reason": "audio_too_long",
+      "wav": "wavs/0024_Chapter_24_Not_giving_in_0025.wav",
+      "text": "then I can set up another subsidiary of Pioneer Technology as the Pioneer Technology Robot Company responsible for Dubai.",
+      "duration_sec": 9.293
+    },
+    {
+      "line": 1636,
+      "reason": "audio_too_long",
+      "wav": "wavs/0024_Chapter_24_Not_giving_in_0030.wav",
+      "text": "And if he can win over half of the top government officials in the United States, with only 20% of the shares, for Killian, no, for Killian, it is earned with blood for everyone.",
+      "duration_sec": 11.293
+    },
+    {
+      "line": 1638,
+      "reason": "audio_too_long",
+      "wav": "wavs/0024_Chapter_24_Not_giving_in_0032.wav",
+      "text": "It has openly and secretly opposed the military and the government so many times, and even stopped cooperating with the military in the end. Why can it still stand?",
+      "duration_sec": 11.001
+    },
+    {
+      "line": 1644,
+      "reason": "audio_too_short",
+      "wav": "wavs/0024_Chapter_24_Not_giving_in_0038.wav",
+      "text": "What's the meaning?",
+      "duration_sec": 1.043
+    },
+    {
+      "line": 1660,
+      "reason": "audio_too_long",
+      "wav": "wavs/0024_Chapter_24_Not_giving_in_0056.wav",
+      "text": "After hearing Redmond's speech, Kennedy did not speak anymore, and just turned his head and looked at Killian in front of him, as if waiting for his explanation.",
+      "duration_sec": 9.616
+    },
+    {
+      "line": 1665,
+      "reason": "audio_too_long",
+      "wav": "wavs/0024_Chapter_24_Not_giving_in_0061.wav",
+      "text": "Second, not being listed can ensure that within ourselves, everyone's shares are pure and will not be diluted, and what I give out will not be easily taken back.",
+      "duration_sec": 10.227
+    },
+    {
+      "line": 1668,
+      "reason": "audio_too_long",
+      "wav": "wavs/0024_Chapter_24_Not_giving_in_0064.wav",
+      "text": "But believe me, Congressman Kennedy and Congressman Redman, if you join, you will definitely not suffer a loss, and you will even feel that excellent value for money.",
+      "duration_sec": 10.617
+    },
+    {
+      "line": 1674,
+      "reason": "audio_too_short",
+      "wav": "wavs/0024_Chapter_24_Not_giving_in_0071.wav",
+      "text": "I'm not stupid.",
+      "duration_sec": 1.111
+    },
+    {
+      "line": 1678,
+      "reason": "audio_too_long",
+      "wav": "wavs/0024_Chapter_24_Not_giving_in_0075.wav",
+      "text": "Third, if I really want to defraud money, I can definitely hang you up first, and then use your name to find successful people in the United States.",
+      "duration_sec": 9.306
+    },
+    {
+      "line": 1681,
+      "reason": "chapter_title",
+      "wav": "wavs/0025_Chapter_25_Cooperation_0000.wav",
+      "text": "Title Chapter 25 Cooperation"
+    },
+    {
+      "line": 1687,
+      "reason": "audio_too_long",
+      "wav": "wavs/0025_Chapter_25_Cooperation_0006.wav",
+      "text": "Even Kennedy was notified so early that the government was also interested in Baymax and wanted to invest in it as a star enterprise.",
+      "duration_sec": 9.568
+    },
+    {
+      "line": 1696,
+      "reason": "audio_too_long",
+      "wav": "wavs/0025_Chapter_25_Cooperation_0017.wav",
+      "text": "For Killian, with a small investment in technology, he can rely on a big tree to develop his own technology with peace of mind and let the US government protect him.",
+      "duration_sec": 11.073
+    },
+    {
+      "line": 1707,
+      "reason": "audio_too_short",
+      "wav": "wavs/0025_Chapter_25_Cooperation_0029.wav",
+      "text": "Same thing in return.",
+      "duration_sec": 1.303
+    },
+    {
+      "line": 1711,
+      "reason": "audio_too_quiet",
+      "wav": "wavs/0025_Chapter_25_Cooperation_0033.wav",
+      "text": "Ha ha ha! Cheers to our friendship!",
+      "duration_sec": 2.238
+    },
+    {
+      "line": 1715,
+      "reason": "audio_too_quiet",
+      "wav": "wavs/0025_Chapter_25_Cooperation_0038.wav",
+      "text": "How was it? Judging from how happy you were when you left, it must have been a success.",
+      "duration_sec": 5.255
+    },
+    {
+      "line": 1717,
+      "reason": "audio_too_short",
+      "wav": "wavs/0025_Chapter_25_Cooperation_0040.wav",
+      "text": "Lisa asked curiously.",
+      "duration_sec": 1.734
+    },
+    {
+      "line": 1719,
+      "reason": "audio_too_long",
+      "wav": "wavs/0025_Chapter_25_Cooperation_0042.wav",
+      "text": "Lisa, when you go back, let the legal department be responsible for drafting this cooperation agreement with Congressman Kennedy and the others.",
+      "duration_sec": 9.238
+    },
+    {
+      "line": 1723,
+      "reason": "audio_too_short",
+      "wav": "wavs/0025_Chapter_25_Cooperation_0046.wav",
+      "text": "Okay, no problem.",
+      "duration_sec": 1.393
+    },
+    {
+      "line": 1728,
+      "reason": "audio_too_long",
+      "wav": "wavs/0025_Chapter_25_Cooperation_0051.wav",
+      "text": "Thanks to Killian's confidence, Lisa got along much more harmoniously with the two congressmen's wives, and they even treated each other like sisters throughout the whole process.",
+      "duration_sec": 10.94
+    },
+    {
+      "line": 1735,
+      "reason": "audio_too_short",
+      "wav": "wavs/0025_Chapter_25_Cooperation_0058.wav",
+      "text": "Everything is going smoothly.",
+      "duration_sec": 1.908
+    },
+    {
+      "line": 1738,
+      "reason": "audio_too_long",
+      "wav": "wavs/0025_Chapter_25_Cooperation_0061.wav",
+      "text": "Okay, you can go back and rest early. In the coming time, the company will experience rapid development, and its scale will definitely expand again.",
+      "duration_sec": 9.916
+    },
+    {
+      "line": 1740,
+      "reason": "audio_too_long",
+      "wav": "wavs/0025_Chapter_25_Cooperation_0063.wav",
+      "text": "After the car parked at his villa, Kilian opened the car door and gave Lisa instructions before getting out of the car, then got out of the car and walked towards the room.",
+      "duration_sec": 10.344
+    },
+    {
+      "line": 1741,
+      "reason": "audio_too_short",
+      "wav": "wavs/0025_Chapter_25_Cooperation_0064.wav",
+      "text": "Welcome home, sir.",
+      "duration_sec": 1.151
+    },
+    {
+      "line": 1746,
+      "reason": "audio_too_short",
+      "wav": "wavs/0025_Chapter_25_Cooperation_0069.wav",
+      "text": "Guess who is it?",
+      "duration_sec": 1.103
+    },
+    {
+      "line": 1754,
+      "reason": "audio_too_long",
+      "wav": "wavs/0025_Chapter_25_Cooperation_0077.wav",
+      "text": "Charlie Alex Robb-Modiz, Pfizer's CEO, Francis Henry Merck's CEO, Robb-Modiz and Alfred Gerald, CEO of ABBVI Biopharmaceuticals.",
+      "duration_sec": 10.799
+    },
+    {
+      "line": 1755,
+      "reason": "audio_too_short",
+      "wav": "wavs/0025_Chapter_25_Cooperation_0078.wav",
+      "text": "after searching through the internet.",
+      "duration_sec": 1.981
+    },
+    {
+      "line": 1759,
+      "reason": "audio_too_long",
+      "wav": "wavs/0025_Chapter_25_Cooperation_0082.wav",
+      "text": "After all, when he first released Dubai, he knew that Dubai's biometric monitoring black technology would definitely destroy the jobs of many pharmaceutical companies.",
+      "duration_sec": 11.247
+    }
+  ]
+}
