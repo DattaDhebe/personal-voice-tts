@@ -6,6 +6,7 @@ import json
 import re
 from pathlib import Path
 
+import numpy as np
 import soundfile as sf
 
 
@@ -48,6 +49,12 @@ def parse_args() -> argparse.Namespace:
         type=float,
         default=10.5,
         help="Drop clips longer than this many seconds. Set <= 0 to disable.",
+    )
+    parser.add_argument(
+        "--min-rms",
+        type=float,
+        default=0.0,
+        help="Drop clips with RMS below this threshold. Set <= 0 to disable.",
     )
     return parser.parse_args()
 
@@ -115,7 +122,7 @@ def removal_reason(text: str) -> str | None:
     return None
 
 
-def audio_removal_reason(wav_path: Path, min_duration: float, max_duration: float) -> tuple[str | None, float | None]:
+def audio_removal_reason(wav_path: Path, min_duration: float, max_duration: float, min_rms: float) -> tuple[str | None, float | None]:
     data, sample_rate = sf.read(str(wav_path), dtype="float32", always_2d=False)
     if data.ndim > 1:
         data = data.mean(axis=1)
@@ -124,6 +131,10 @@ def audio_removal_reason(wav_path: Path, min_duration: float, max_duration: floa
         return "audio_too_short", duration
     if max_duration > 0 and duration > max_duration:
         return "audio_too_long", duration
+    if min_rms > 0:
+        rms = np.sqrt(np.mean(data**2))
+        if rms < min_rms:
+            return "audio_too_quiet", duration
     return None, duration
 
 
@@ -171,7 +182,7 @@ def main() -> None:
             )
             continue
 
-        audio_reason, duration = audio_removal_reason(wav_path, args.min_duration, args.max_duration)
+        audio_reason, duration = audio_removal_reason(wav_path, args.min_duration, args.max_duration, args.min_rms)
         if audio_reason is not None:
             removed_rows.append(
                 {

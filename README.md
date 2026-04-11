@@ -117,6 +117,26 @@ Useful options for your RTX 3050 6GB:
 
 Training artifacts are written under `training_runs/vits_personal/`.
 
+### Training Management Commands
+
+**Start training:**
+
+```powershell
+python train_vits.py --restore-path training_runs/vits_personal/male_refine_cleaned_lr5e5-April-05-2026_10+12PM-17d46f6/best_model_94516.pth --run-name male_refine_cleaned_v3 --device-index 0 --save-step 500 --save-n-checkpoints 5 --batch-size 2 --grad-accum 1 --workers 0 --grad-clip 1.0 --lr-gen 0.00005 --lr-disc 0.00005 --epochs 1000
+```
+
+**Watch training progress:**
+
+```powershell
+Get-Content training_runs\vits_personal\male_refine_cleaned_v3*\trainer_0_log.txt -Wait -Tail 20
+```
+
+**Stop training:**
+
+```powershell
+.\stop_training.ps1
+```
+
 Generate checkpoint preview samples every 2000 steps from a run:
 
 ```powershell
