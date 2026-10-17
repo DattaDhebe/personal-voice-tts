@@ -1,5 +1,86 @@
 # Personal Voice TTS
 
+**Dataset preparation → VITS training → checkpoint inference**
+
+Python · Coqui TTS · VITS · PyTorch
+
+[Workflow](#workflow) · [Getting started](#getting-started) · [Code map](#code-map) · [Training notes](#training-notes) · [Retained audio sample](trained_test.wav)
+
+A personal VITS training and inference workspace for single-speaker speech synthesis, with audio preparation, dataset diagnostics, checkpoint selection and training monitoring.
+
+## Workflow
+
+| Stage | Entry point | Purpose |
+| --- | --- | --- |
+| Inspect | [analyze_dataset.py](analyze_dataset.py) | Review audio and metadata quality |
+| Clean | [clean_dataset.py](clean_dataset.py) | Filter dataset rows |
+| Split | [prepare_dataset.py](prepare_dataset.py) | Create reproducible train/validation metadata |
+| Train | [train_vits.py](train_vits.py) | Configure and run VITS training |
+| Infer | [infer_trained.py](infer_trained.py) | Generate speech from a retained run |
+| Monitor | [generate_checkpoint_samples.py](generate_checkpoint_samples.py) | Produce checkpoint samples for listening |
+
+## Getting started
+
+Create an isolated Python environment compatible with the Coqui TTS dependency range in [requirements.txt](requirements.txt). The scripts use modern Python type annotations; verify the dependency and Python combination before installation.
+
+```bash
+python -m pip install -r requirements.txt
+```
+
+Choose a PyTorch/CUDA build appropriate for your own hardware. Review the command-line options:
+
+```bash
+python prepare_dataset.py --help
+python train_vits.py --help
+python infer_trained.py --help
+```
+
+### Supply a dataset
+
+Provide transcribed WAV files under `processed_dataset/wavs/` and a `processed_dataset/metadata.csv` with three pipe-separated columns:
+
+```text
+wavs/example.wav|Original transcript|Normalized transcript
+```
+
+The preparation script checks the referenced files and produces training/validation metadata. Review cleaning settings and the default paths before processing your own dataset.
+
+### Train and generate speech
+
+After the dataset and split files are ready, training parameters are exposed through `train_vits.py`. Inference needs a real run directory containing its configuration and a compatible checkpoint:
+
+```bash
+python infer_trained.py --run-dir path/to/run --text "A short synthesis example." --output sample.wav
+```
+
+Use recordings you have permission to use. Dataset, model and upstream software terms apply to any resulting use.
+
+## Code map
+
+| Location | Role |
+| --- | --- |
+| [main.py](main.py) | Pretrained-model inference entry point |
+| [train_vits.py](train_vits.py) | Training configuration, dataset paths and checkpoint options |
+| [infer_trained.py](infer_trained.py) | Run selection, checkpoint loading and WAV output |
+| [processed_dataset](processed_dataset) | Dataset metadata workspace |
+| [FILE_MANAGEMENT.md](FILE_MANAGEMENT.md) | Artifact-management notes |
+| PowerShell scripts in the root | Local run launch and monitoring helpers |
+
+Some PowerShell helpers refer to specific checkpoint folders from the original machine. Inspect and adapt those paths before use. A compatible trained checkpoint is required for personal-voice inference.
+
+## Project scope
+
+This repository contains experiment and development scripts. The original hardware settings, checkpoint names and dataset statistics below describe historical runs; they are not current quality or performance guarantees.
+
+The companion reading application is [DhebeVoice](https://github.com/DattaDhebe/dhebevoice-app).
+
+## Training notes
+
+<details>
+<summary><strong>Open the original setup, experiment and troubleshooting notes</strong></summary>
+
+These notes retain the original training context. Local paths, hardware assumptions and reported statistics may differ from your environment. Check current script options before reusing a command.
+
 A comprehensive Text-to-Speech (TTS) training and inference framework using [Coqui TTS](https://github.com/coqui-ai/TTS) with VITS model for creating personalized voice synthesis. Train, refine, and deploy custom voice models with GPU acceleration (CUDA) on your own audio data for high-quality, natural-sounding speech generation.
 
 **Repository**: https://github.com/DattaDhebe/personal-voice-tts
@@ -267,9 +348,9 @@ Use a specific run directory:
 python infer_trained.py --run-dir training_runs\vits_personal\male_refine_cleaned_v3*\* --text "Inference from a chosen checkpoint."
 ```
 
-## Dataset Quality Metrics (Latest)
+## Recorded dataset snapshot
 
-Current dataset statistics after cleaning:
+Statistics recorded in the original experiment notes; they have not been revalidated against the current repository:
 
 - **Total Samples**: 1,432 (after filtering)
 - **Training Samples**: 1,404
@@ -296,10 +377,10 @@ Current dataset statistics after cleaning:
 - **Optimizer**: AdamW
 - **Learning Rate**: 2e-4 (generator), 2e-4 (discriminator), refined to 5e-5 for fine-tuning
 
-### Training Details
-- **Current Status**: Continuing from ~96.5k steps
-- **Target**: 100k+ steps for optimal quality
-- **Latest Checkpoint**: best_model_94516.pth (54k parameters)
+### Recorded training details
+- **Recorded status**: Continuing from ~96.5k steps
+- **Target**: 100k+ steps in the original experiment; quality requires listening and evaluation
+- **Recorded checkpoint filename**: best_model_94516.pth
 
 ## Troubleshooting
 
@@ -339,3 +420,9 @@ This is a personal training project. Modifications are welcome for experimenting
 - Custom hyperparameters
 - Dataset preprocessing techniques
 - Training optimization strategies
+
+</details>
+
+---
+
+By [Datta Dhebe](https://github.com/DattaDhebe).
