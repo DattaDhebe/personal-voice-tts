@@ -1,12 +1,14 @@
 # Personal Voice TTS
 
-**Dataset preparation → VITS training → checkpoint inference**
+**Fine-tune a single voice from a selected VITS checkpoint**
 
 Python · Coqui TTS · VITS · PyTorch
 
 [Workflow](#workflow) · [Getting started](#getting-started) · [Code map](#code-map) · [Training notes](#training-notes) · [Retained audio sample](trained_test.wav)
 
-A personal VITS training and inference workspace for single-speaker speech synthesis, with audio preparation, dataset diagnostics, checkpoint selection and training monitoring.
+Use [the Windows launcher](start_training.ps1) to start a new fine-tuning run from a specific model file with `--restore-path`. Set the source folder and checkpoint to match your own files first. [Watch the training log](watch_training.ps1) for the most recent `male_refine*` run and [generate speech](#train-and-generate-speech) from a checkpoint you want to evaluate.
+
+For dataset preparation or continuing an existing run with `--continue-path`, see [TTS Humanize](https://github.com/DattaDhebe/tts_humanize). Both projects share the same Python training and inference scripts.
 
 ## Workflow
 
@@ -72,7 +74,7 @@ Some PowerShell helpers refer to specific checkpoint folders from the original m
 
 This repository contains experiment and development scripts. The original hardware settings, checkpoint names and dataset statistics below describe historical runs; they are not current quality or performance guarantees.
 
-The companion reading application is [DhebeVoice](https://github.com/DattaDhebe/dhebevoice-app).
+DhebeVoice, the companion Android reading app, has a private codebase.
 
 ## Training notes
 
